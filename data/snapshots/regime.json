@@ -53,47 +53,46 @@
       "is_outperforming": false
     }
   ],
-  "macro_pressure_index": 35.0,
-  "macro_regime_impact": "GOLDILOCKS",
+  "macro_pressure_index": 50.0,
+  "macro_regime_impact": "NEUTRAL",
   "macro_factors": {
-    "as_of_date": "2026-11-20",
-    "macro_pressure_index": 35.0,
-    "regime_impact": "GOLDILOCKS",
+    "as_of_date": "2026-11-28",
+    "macro_pressure_index": 50.0,
+    "regime_impact": "NEUTRAL",
     "brent_crude": {
       "symbol": "BZ=F",
       "name": "Brent Crude Oil ($/bbl)",
-      "current_value": 89.3,
-      "change_5d_pct": -6.82,
-      "change_20d_pct": -17.92,
+      "current_value": 95.44,
+      "change_5d_pct": 3.76,
+      "change_20d_pct": -17.24,
       "interpretation": "Stable / Benign"
     },
     "us_10y_yield": {
       "symbol": "^TNX",
       "name": "US 10-Year Treasury Yield (%)",
-      "current_value": 5.05,
-      "change_5d_pct": -1.0,
-      "change_20d_pct": -1.5,
+      "current_value": 4.94,
+      "change_5d_pct": -2.3,
+      "change_20d_pct": -3.44,
       "interpretation": "Yields controlled"
     },
     "usdinr": {
       "symbol": "USDINR=X",
       "name": "USD / INR Exchange Rate",
-      "current_value": 92.69,
-      "change_5d_pct": -1.43,
-      "change_20d_pct": -2.43,
+      "current_value": 92.99,
+      "change_5d_pct": 0.34,
+      "change_20d_pct": -2.31,
       "interpretation": "Rupee orderly"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "name": "US Dollar Index (DXY)",
-      "current_value": 103.82,
-      "change_5d_pct": 0.4,
-      "change_20d_pct": 2.06,
+      "current_value": 104.01,
+      "change_5d_pct": 0.11,
+      "change_20d_pct": 1.78,
       "interpretation": "Dollar neutral"
     },
     "tailwinds": [
-      "Brent Crude softened -6.8% in 5 days (positive for Indian margins)",
-      "Rupee appreciation indicates positive capital inflow"
+      "Stable global interest rates and orderly crude prices"
     ],
     "headwinds": [
       "No severe macro shocks active"
@@ -110,9 +109,9 @@
     "total_call_oi": 15000000,
     "total_put_oi": 15300000,
     "sentiment": "NEUTRAL",
-    "as_of_timestamp": "2026-11-28T21:42:23.596276",
+    "as_of_timestamp": "2026-11-28T16:15:13.448391",
     "data_source": "BENCHMARK_DERIVATIVES_BASELINE"
   },
-  "evaluated_at": "2026-11-28T16:13:26.295748",
-  "snapshot_generated_at": "2026-11-28T21:43:26.273066+05:30"
+  "evaluated_at": "2026-11-28T16:15:32.158353",
+  "snapshot_generated_at": "2026-11-28T21:45:32.146275+05:30"
 }
