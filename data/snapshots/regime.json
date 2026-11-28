@@ -109,9 +109,9 @@
     "total_call_oi": 15000000,
     "total_put_oi": 15300000,
     "sentiment": "NEUTRAL",
-    "as_of_timestamp": "2026-11-28T16:15:13.448391",
+    "as_of_timestamp": "2026-11-28T16:17:31.539116",
     "data_source": "BENCHMARK_DERIVATIVES_BASELINE"
   },
-  "evaluated_at": "2026-11-28T16:15:32.158353",
-  "snapshot_generated_at": "2026-11-28T21:45:32.146275+05:30"
+  "evaluated_at": "2026-11-28T16:17:32.223934",
+  "snapshot_generated_at": "2026-11-28T21:47:29.865563+05:30"
 }

@@ -1,1897 +1,34 @@
 {
-  "scan_date": "2026-11-27",
-  "scan_timestamp": "2026-11-27 01:09:06 IST",
-  "total_screened": 750,
-  "undervalued_count": 17,
+  "scan_date": "2026-11-28",
+  "scan_timestamp": "2026-11-28 21:47:25 IST",
+  "total_screened": 30,
+  "undervalued_count": 4,
   "value_picks": [
-    {
-      "symbol": "CHENNPETRO.NS",
-      "passed": true,
-      "sector": "Diversified/Other",
-      "current_price": 1443.8,
-      "sma_200": 1196.52,
-      "fair_value_min": 7602.99,
-      "fair_value_max": 9714.94,
-      "fair_value_mid": 8447.77,
-      "margin_of_safety_pct": 82.91,
-      "target_weight_pct": 5.0,
-      "tranche_plan": {
-        "tranche_1_initial": {
-          "pct": 40.0,
-          "price_target": 1443.800048828125,
-          "trigger": "Immediate on approval"
-        },
-        "tranche_2_pullback": {
-          "pct": 30.0,
-          "price_target": 1371.61,
-          "trigger": "5% dip or 50-EMA test"
-        },
-        "tranche_3_deep_value": {
-          "pct": 30.0,
-          "price_target": 1299.42,
-          "trigger": "10% dip or 200-SMA support"
-        }
-      },
-      "thesis_break_triggers": [
-        "Promoter share pledge exceeds 10% or rises > 5% in a single quarter.",
-        "Two consecutive quarters of negative earnings growth or EBITDA margin collapse > 300 bps.",
-        "ROE drops below 12% on trailing 12-month basis.",
-        "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
-      ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
-      "fundamentals": {
-        "symbol": "CHENNPETRO.NS",
-        "market_cap_cr": 21440.2629632,
-        "pe_ratio": 3.76,
-        "pb_ratio": 1.58,
-        "roe_pct": 50.87,
-        "debt_to_equity": 0.16,
-        "rev_growth_yoy_pct": 25.9,
-        "earnings_growth_yoy_pct": 212.4,
-        "source": "yfinance_info",
-        "as_of_date": "2026-11-18"
-      },
-      "rejection_reasons": [],
-      "unverified_badges": [],
-      "conviction_tier": "HIGH_CONVICTION",
-      "gemini_audit": {
-        "verdict": "APPROVED_HIGH_CONVICTION",
-        "ai_conviction_pct": 80.0,
-        "is_cyclical": false,
-        "moat_assessment": "Moderate economic moat",
-        "multiple_sanity_verdict": "Checked against sector bounds",
-        "recommended_pe_cap": 22.0,
-        "bull_thesis": "Strong balance sheet with 50.87% ROE and +82.9% discount to fair worth.",
-        "bear_risk": "Slower earnings momentum.",
-        "summary": "Algorithmic institutional valuation fallback."
-      },
-      "compounder_score": 92.0,
-      "compounder_grade": "GRADE A (Institutional Compounder)",
-      "compounder_breakdown": {
-        "symbol": "CHENNPETRO.NS",
-        "company_name": "Chennai Petroleum Corporation Ltd",
-        "sector": "Diversified/Other",
-        "total_score": 92.0,
-        "max_possible_score": 100.0,
-        "score_percentage": 92.0,
-        "grade": "GRADE A (Institutional Compounder)",
-        "verdict": "APPROVED_COMPOUNDER",
-        "is_vetoed": false,
-        "veto_reason": null,
-        "categories": {
-          "financial_quality": {
-            "name": "Financial Quality",
-            "weight": 20.0,
-            "score": 17.0,
-            "max_score": 20.0,
-            "rating_pct": 85.0,
-            "notes": [
-              "Exceptional ROCE (34.9% >= 25%) indicates strong economic moat (+7.0/7)",
-              "Top-quartile ROE (32.0% >= 20%) (+6.0/6)",
-              "Slim operating margin (10.0%) (+1.0/4)",
-              "Consistent 3-Year ROE track record (23.0% >= 15%) (+3.0/3)"
-            ]
-          },
-          "earnings_growth": {
-            "name": "Earnings Growth",
-            "weight": 15.0,
-            "score": 15.0,
-            "max_score": 15.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "High revenue CAGR (23.0% >= 15%) (+7.5/7.5)",
-              "Robust net profit CAGR (64.0% >= 15%) (+7.5/7.5)"
-            ]
-          },
-          "cash_flow": {
-            "name": "Cash Flow",
-            "weight": 15.0,
-            "score": 15.0,
-            "max_score": 15.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "High-integrity cash conversion: 5Y CFO/PAT is 90.0% (+8.0/8)",
-              "Sustained positive Free Cash Flow generation (Latest FCF: \u20b92,045 Cr) (+7.0/7)"
-            ]
-          },
-          "valuation": {
-            "name": "Valuation",
-            "weight": 20.0,
-            "score": 20.0,
-            "max_score": 20.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Attractive valuation: PEG=0.06 or P/E (3.8x) at steep discount to Diversified/Other benchmark (20.0x) (+10.0/10)",
-              "Price to Book (1.6x) justified by return on capital (+5.0/5)",
-              "Strong Margin of Safety (+82.9% discount to intrinsic worth) (+5.0/5)"
-            ]
-          },
-          "balance_sheet": {
-            "name": "Balance Sheet",
-            "weight": 10.0,
-            "score": 8.5,
-            "max_score": 10.0,
-            "rating_pct": 85.0,
-            "notes": [
-              "Conservative industrial leverage (D/E: 0.16 <= 0.5) (+5.5/7)",
-              "Strong retained earnings buffer and solvency cushions (+3.0/3)"
-            ]
-          },
-          "technicals": {
-            "name": "Technicals",
-            "weight": 10.0,
-            "score": 7.5,
-            "max_score": 10.0,
-            "rating_pct": 75.0,
-            "notes": [
-              "Trading above 200-SMA structural baseline (+2.5/4)",
-              "Healthy momentum: RSI (48.5) in constructive accumulation zone (+3.0/3)",
-              "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
-            ]
-          },
-          "market_conditions": {
-            "name": "Market Conditions",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Macro Regime is GREEN: Institutional equity tailwind (+3.0/3)",
-              "India VIX (14.5) reflects stable market regime (+2.0/2)"
-            ]
-          },
-          "governance": {
-            "name": "Governance",
-            "weight": 5.0,
-            "score": 4.0,
-            "max_score": 5.0,
-            "rating_pct": 80.0,
-            "notes": [
-              "Zero promoter share pledging (0.0%) (+3.0/3)",
-              "Moderate institutional backing (FII+DII: 17.0%) (+1.0/2)"
-            ]
-          }
-        },
-        "summary_verdict": "HIGH CONVICTION COMPOUNDER (92.0/100): Exceptional ROCE, cash conversion, and balance sheet strength.",
-        "key_strengths": [
-          "Financial Quality: Exceptional ROCE (34.9% >= 25%) indicates strong economic moat",
-          "Earnings Growth: High revenue CAGR (23.0% >= 15%)",
-          "Cash Flow: High-integrity cash conversion: 5Y CFO/PAT is 90.0%",
-          "Valuation: Attractive valuation: PEG=0.06 or P/E (3.8x) at steep discount to Diversified/Other benchmark (20.0x)"
-        ],
-        "key_risks": [],
-        "forward_estimates": {
-          "symbol": "CHENNPETRO",
-          "trailing_pe": 3.77,
-          "forward_pe": 4.07,
-          "trailing_eps": 382.9,
-          "forward_eps": 354.4,
-          "peg_ratio": 1.2,
-          "target_median_price": 1885.0,
-          "current_price": 1443.8,
-          "analyst_upside_pct": 30.56,
-          "recommendation_key": "none",
-          "number_of_analyst_opinions": 1,
-          "forward_growth_pct": -7.44,
-          "is_value_trap": false,
-          "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
-          "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
-        },
-        "event_risk_level": "CLEAN",
-        "invalidation_triggers": [
-          "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 24.4%",
-          "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
-          "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
-          "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
-          "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
-        ]
-      }
-    },
-    {
-      "symbol": "UNIONBANK.NS",
-      "passed": true,
-      "sector": "Banking",
-      "current_price": 208.2,
-      "sma_200": 178.27,
-      "fair_value_min": 623.74,
-      "fair_value_max": 797.0,
-      "fair_value_mid": 693.04,
-      "margin_of_safety_pct": 69.96,
-      "target_weight_pct": 5.0,
-      "tranche_plan": {
-        "tranche_1_initial": {
-          "pct": 40.0,
-          "price_target": 208.1999969482422,
-          "trigger": "Immediate on approval"
-        },
-        "tranche_2_pullback": {
-          "pct": 30.0,
-          "price_target": 197.79,
-          "trigger": "5% dip or 50-EMA test"
-        },
-        "tranche_3_deep_value": {
-          "pct": 30.0,
-          "price_target": 187.38,
-          "trigger": "10% dip or 200-SMA support"
-        }
-      },
-      "thesis_break_triggers": [
-        "Promoter share pledge exceeds 10% or rises > 5% in a single quarter.",
-        "Two consecutive quarters of negative earnings growth or EBITDA margin collapse > 300 bps.",
-        "ROE drops below 12% on trailing 12-month basis.",
-        "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
-      ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
-      "fundamentals": {
-        "symbol": "UNIONBANK.NS",
-        "market_cap_cr": 158702.6591744,
-        "pe_ratio": 7.21,
-        "pb_ratio": 1.11,
-        "roe_pct": 16.29,
-        "debt_to_equity": "UNKNOWN",
-        "rev_growth_yoy_pct": 15.6,
-        "earnings_growth_yoy_pct": 29.3,
-        "source": "yfinance_info",
-        "as_of_date": "2026-11-17"
-      },
-      "rejection_reasons": [],
-      "unverified_badges": [],
-      "conviction_tier": "HIGH_CONVICTION",
-      "gemini_audit": {
-        "verdict": "APPROVED_HIGH_CONVICTION",
-        "ai_conviction_pct": 80.0,
-        "is_cyclical": false,
-        "moat_assessment": "Moderate economic moat",
-        "multiple_sanity_verdict": "Checked against sector bounds",
-        "recommended_pe_cap": 22.0,
-        "bull_thesis": "Strong balance sheet with 16.29% ROE and +70.0% discount to fair worth.",
-        "bear_risk": "Slower earnings momentum.",
-        "summary": "Algorithmic institutional valuation fallback."
-      },
-      "compounder_score": 91.0,
-      "compounder_grade": "GRADE A (Institutional Compounder)",
-      "compounder_breakdown": {
-        "symbol": "UNIONBANK.NS",
-        "company_name": "Union Bank of India",
-        "sector": "Banking",
-        "total_score": 91.0,
-        "max_possible_score": 100.0,
-        "score_percentage": 91.0,
-        "grade": "GRADE A (Institutional Compounder)",
-        "verdict": "APPROVED_COMPOUNDER",
-        "is_vetoed": false,
-        "veto_reason": null,
-        "categories": {
-          "financial_quality": {
-            "name": "Financial Quality",
-            "weight": 20.0,
-            "score": 16.5,
-            "max_score": 20.0,
-            "rating_pct": 82.5,
-            "notes": [
-              "Bank ROE (15.7%) healthy (+5.0/7)",
-              "Healthy ROE (15.7% >= 15%) (+4.5/6)",
-              "High operating margin (6.0% >= 20%) (+4.0/4)",
-              "Consistent 3-Year ROE track record (16.0% >= 15%) (+3.0/3)"
-            ]
-          },
-          "earnings_growth": {
-            "name": "Earnings Growth",
-            "weight": 15.0,
-            "score": 13.0,
-            "max_score": 15.0,
-            "rating_pct": 86.7,
-            "notes": [
-              "Steady revenue CAGR (10.0% >= 10%) (+5.5/7.5)",
-              "Robust net profit CAGR (47.0% >= 15%) (+7.5/7.5)"
-            ]
-          },
-          "cash_flow": {
-            "name": "Cash Flow",
-            "weight": 15.0,
-            "score": 13.5,
-            "max_score": 15.0,
-            "rating_pct": 90.0,
-            "notes": [
-              "Banking liquidity & operating cash conversion validated (+7.0/8)",
-              "Bank statutory liquidity & capital ratios sound (+6.5/7)"
-            ]
-          },
-          "valuation": {
-            "name": "Valuation",
-            "weight": 20.0,
-            "score": 20.0,
-            "max_score": 20.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Attractive valuation: PEG=0.15 or P/E (7.2x) at steep discount to Banking benchmark (16.0x) (+10.0/10)",
-              "Price to Book (1.1x) justified by return on capital (+5.0/5)",
-              "Strong Margin of Safety (+70.0% discount to intrinsic worth) (+5.0/5)"
-            ]
-          },
-          "balance_sheet": {
-            "name": "Balance Sheet",
-            "weight": 10.0,
-            "score": 9.0,
-            "max_score": 10.0,
-            "rating_pct": 90.0,
-            "notes": [
-              "Regulated banking balance sheet with institutional deposit franchise (+9.0/10)"
-            ]
-          },
-          "technicals": {
-            "name": "Technicals",
-            "weight": 10.0,
-            "score": 9.0,
-            "max_score": 10.0,
-            "rating_pct": 90.0,
-            "notes": [
-              "Bullish trend alignment: Price > 50-EMA > 200-SMA (+4.0/4)",
-              "Healthy momentum: RSI (64.7) in constructive accumulation zone (+3.0/3)",
-              "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
-            ]
-          },
-          "market_conditions": {
-            "name": "Market Conditions",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Macro Regime is GREEN: Institutional equity tailwind (+3.0/3)",
-              "India VIX (14.5) reflects stable market regime (+2.0/2)"
-            ]
-          },
-          "governance": {
-            "name": "Governance",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Zero promoter share pledging (0.0%) (+3.0/3)",
-              "Strong institutional ownership (FII+DII: 21.0%) (+2.0/2)"
-            ]
-          }
-        },
-        "summary_verdict": "HIGH CONVICTION COMPOUNDER (91.0/100): Exceptional ROCE, cash conversion, and balance sheet strength.",
-        "key_strengths": [
-          "Financial Quality: Bank ROE (15.7%) healthy",
-          "Earnings Growth: Steady revenue CAGR (10.0% >= 10%)",
-          "Cash Flow: Banking liquidity & operating cash conversion validated",
-          "Valuation: Attractive valuation: PEG=0.15 or P/E (7.2x) at steep discount to Banking benchmark (16.0x)"
-        ],
-        "key_risks": [
-          "Company has low interest coverage ratio.",
-          "The company has delivered a poor sales growth of 9.03% over past five years."
-        ],
-        "forward_estimates": {
-          "symbol": "UNIONBANK",
-          "trailing_pe": 7.22,
-          "forward_pe": 7.24,
-          "trailing_eps": 28.82,
-          "forward_eps": 28.77,
-          "peg_ratio": 1.2,
-          "target_median_price": 200.0,
-          "current_price": 208.2,
-          "analyst_upside_pct": -3.94,
-          "recommendation_key": "buy",
-          "number_of_analyst_opinions": 17,
-          "forward_growth_pct": -0.18,
-          "is_value_trap": false,
-          "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
-          "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
-        },
-        "event_risk_level": "CLEAN",
-        "invalidation_triggers": [
-          "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 12.0%",
-          "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
-          "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
-          "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
-          "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
-        ]
-      }
-    },
-    {
-      "symbol": "IOC.NS",
-      "passed": true,
-      "sector": "Energy",
-      "current_price": 145.0,
-      "sma_200": 144.32,
-      "fair_value_min": 430.89,
-      "fair_value_max": 550.59,
-      "fair_value_mid": 478.77,
-      "margin_of_safety_pct": 69.71,
-      "target_weight_pct": 5.0,
-      "tranche_plan": {
-        "tranche_1_initial": {
-          "pct": 40.0,
-          "price_target": 145.0,
-          "trigger": "Immediate on approval"
-        },
-        "tranche_2_pullback": {
-          "pct": 30.0,
-          "price_target": 137.75,
-          "trigger": "5% dip or 50-EMA test"
-        },
-        "tranche_3_deep_value": {
-          "pct": 30.0,
-          "price_target": 130.5,
-          "trigger": "10% dip or 200-SMA support"
-        }
-      },
-      "thesis_break_triggers": [
-        "Promoter share pledge exceeds 10% or rises > 5% in a single quarter.",
-        "Two consecutive quarters of negative earnings growth or EBITDA margin collapse > 300 bps.",
-        "ROE drops below 12% on trailing 12-month basis.",
-        "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
-      ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
-      "fundamentals": {
-        "symbol": "IOC.NS",
-        "market_cap_cr": 205548.7488,
-        "pe_ratio": 4.24,
-        "pb_ratio": 0.86,
-        "roe_pct": 22.62,
-        "debt_to_equity": 0.58,
-        "rev_growth_yoy_pct": 42.2,
-        "earnings_growth_yoy_pct": 173.6,
-        "source": "yfinance_info",
-        "as_of_date": "2026-11-17"
-      },
-      "rejection_reasons": [],
-      "unverified_badges": [],
-      "conviction_tier": "HIGH_CONVICTION",
-      "gemini_audit": {
-        "verdict": "REJECTED_CYCLICAL_TRAP",
-        "ai_conviction_pct": 80.0,
-        "is_cyclical": true,
-        "moat_assessment": "No moat (Commodity cyclical)",
-        "multiple_sanity_verdict": "Checked against sector bounds",
-        "recommended_pe_cap": 12.0,
-        "bull_thesis": "Strong balance sheet with 22.62% ROE and +69.7% discount to fair worth.",
-        "bear_risk": "Cyclical downturn in sector or quarterly margin contraction.",
-        "summary": "Algorithmic institutional valuation fallback."
-      },
-      "compounder_score": 78.5,
-      "compounder_grade": "GRADE B (Solid Quality)",
-      "compounder_breakdown": {
-        "symbol": "IOC.NS",
-        "company_name": "Indian Oil Corporation Ltd",
-        "sector": "Energy",
-        "total_score": 78.5,
-        "max_possible_score": 100.0,
-        "score_percentage": 78.5,
-        "grade": "GRADE B (Solid Quality)",
-        "verdict": "SELECTIVE_COMPOUNDER",
-        "is_vetoed": false,
-        "veto_reason": null,
-        "categories": {
-          "financial_quality": {
-            "name": "Financial Quality",
-            "weight": 20.0,
-            "score": 15.5,
-            "max_score": 20.0,
-            "rating_pct": 77.5,
-            "notes": [
-              "Solid ROCE (18.7% >= 18%) above cost of capital (+5.5/7)",
-              "Top-quartile ROE (20.5% >= 20%) (+6.0/6)",
-              "Slim operating margin (9.0%) (+1.0/4)",
-              "Consistent 3-Year ROE track record (17.0% >= 15%) (+3.0/3)"
-            ]
-          },
-          "earnings_growth": {
-            "name": "Earnings Growth",
-            "weight": 15.0,
-            "score": 15.0,
-            "max_score": 15.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "High revenue CAGR (17.0% >= 15%) (+7.5/7.5)",
-              "Robust net profit CAGR (62.0% >= 15%) (+7.5/7.5)"
-            ]
-          },
-          "cash_flow": {
-            "name": "Cash Flow",
-            "weight": 15.0,
-            "score": 15.0,
-            "max_score": 15.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "High-integrity cash conversion: 5Y CFO/PAT is 145.3% (+8.0/8)",
-              "Sustained positive Free Cash Flow generation (Latest FCF: \u20b948,881 Cr) (+7.0/7)"
-            ]
-          },
-          "valuation": {
-            "name": "Valuation",
-            "weight": 20.0,
-            "score": 12.0,
-            "max_score": 20.0,
-            "rating_pct": 60.0,
-            "notes": [
-              "Attractive valuation: PEG=0.07 or P/E (4.3x) at steep discount to Energy benchmark (22.0x) (+10.0/10)",
-              "Price to Book (0.9x) justified by return on capital (+5.0/5)",
-              "Strong Margin of Safety (+69.7% discount to intrinsic worth) (+5.0/5)",
-              "CRITICAL VALUE TRAP WARNING: Classic Value Trap: Trailing P/E 4.2x appears cheap, but forward EPS is projected to contract -44.0% NTM. (-8.0 pts)"
-            ]
-          },
-          "balance_sheet": {
-            "name": "Balance Sheet",
-            "weight": 10.0,
-            "score": 4.5,
-            "max_score": 10.0,
-            "rating_pct": 45.0,
-            "notes": [
-              "Moderate leverage (D/E: 0.60) (+3.0/7)",
-              "Adequate operational liquidity (+1.5/3)"
-            ]
-          },
-          "technicals": {
-            "name": "Technicals",
-            "weight": 10.0,
-            "score": 7.5,
-            "max_score": 10.0,
-            "rating_pct": 75.0,
-            "notes": [
-              "Trading above 200-SMA structural baseline (+2.5/4)",
-              "Healthy momentum: RSI (57.9) in constructive accumulation zone (+3.0/3)",
-              "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
-            ]
-          },
-          "market_conditions": {
-            "name": "Market Conditions",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Macro Regime is GREEN: Institutional equity tailwind (+3.0/3)",
-              "India VIX (14.5) reflects stable market regime (+2.0/2)"
-            ]
-          },
-          "governance": {
-            "name": "Governance",
-            "weight": 5.0,
-            "score": 4.0,
-            "max_score": 5.0,
-            "rating_pct": 80.0,
-            "notes": [
-              "Zero promoter share pledging (0.0%) (+3.0/3)",
-              "Moderate institutional backing (FII+DII: 18.5%) (+1.0/2)"
-            ]
-          }
-        },
-        "summary_verdict": "APPROVED QUALITY EQUITY (78.5/100): Sound fundamentals with manageable valuation/momentum headwind.",
-        "key_strengths": [
-          "Financial Quality: Solid ROCE (18.7% >= 18%) above cost of capital",
-          "Earnings Growth: High revenue CAGR (17.0% >= 15%)",
-          "Cash Flow: High-integrity cash conversion: 5Y CFO/PAT is 145.3%",
-          "Technicals: Trading above 200-SMA structural baseline"
-        ],
-        "key_risks": [],
-        "forward_estimates": {
-          "symbol": "IOC",
-          "trailing_pe": 4.23,
-          "forward_pe": 7.54,
-          "trailing_eps": 34.3,
-          "forward_eps": 19.22,
-          "peg_ratio": 1.2,
-          "target_median_price": 153.0,
-          "current_price": 145.0,
-          "analyst_upside_pct": 5.52,
-          "recommendation_key": "none",
-          "number_of_analyst_opinions": 31,
-          "forward_growth_pct": -43.97,
-          "is_value_trap": true,
-          "value_trap_reason": "Classic Value Trap: Trailing P/E 4.2x appears cheap, but forward EPS is projected to contract -44.0% NTM.",
-          "as_of_date": "2026-11-25",
-          "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
-        },
-        "event_risk_level": "CLEAN",
-        "invalidation_triggers": [
-          "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 13.1%",
-          "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
-          "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
-          "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
-          "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
-        ]
-      }
-    },
-    {
-      "symbol": "BEPL.NS",
-      "passed": true,
-      "sector": "Diversified/Other",
-      "current_price": 109.61,
-      "sma_200": 104.86,
-      "fair_value_min": 175.3,
-      "fair_value_max": 224.0,
-      "fair_value_mid": 194.78,
-      "margin_of_safety_pct": 43.73,
-      "target_weight_pct": 5.0,
-      "tranche_plan": {
-        "tranche_1_initial": {
-          "pct": 40.0,
-          "price_target": 109.61000061035156,
-          "trigger": "Immediate on approval"
-        },
-        "tranche_2_pullback": {
-          "pct": 30.0,
-          "price_target": 104.13,
-          "trigger": "5% dip or 50-EMA test"
-        },
-        "tranche_3_deep_value": {
-          "pct": 30.0,
-          "price_target": 98.65,
-          "trigger": "10% dip or 200-SMA support"
-        }
-      },
-      "thesis_break_triggers": [
-        "Promoter share pledge exceeds 10% or rises > 5% in a single quarter.",
-        "Two consecutive quarters of negative earnings growth or EBITDA margin collapse > 300 bps.",
-        "ROE drops below 12% on trailing 12-month basis.",
-        "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
-      ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
-      "fundamentals": {
-        "symbol": "BEPL.NS",
-        "market_cap_cr": 2748.6416896,
-        "pe_ratio": 12.38,
-        "pb_ratio": 2.37,
-        "roe_pct": 20.17,
-        "debt_to_equity": "UNKNOWN",
-        "rev_growth_yoy_pct": 24.1,
-        "earnings_growth_yoy_pct": 54.0,
-        "source": "yfinance_info",
-        "as_of_date": "2026-11-18"
-      },
-      "rejection_reasons": [],
-      "unverified_badges": [
-        "\u26a0\ufe0f Debt/Equity Unverified"
-      ],
-      "conviction_tier": "QUALITY_COMPOUNDER",
-      "gemini_audit": {
-        "verdict": "APPROVED_HIGH_CONVICTION",
-        "ai_conviction_pct": 80.0,
-        "is_cyclical": false,
-        "moat_assessment": "Moderate economic moat",
-        "multiple_sanity_verdict": "Checked against sector bounds",
-        "recommended_pe_cap": 22.0,
-        "bull_thesis": "Strong balance sheet with 20.17% ROE and +43.7% discount to fair worth.",
-        "bear_risk": "Slower earnings momentum.",
-        "summary": "Algorithmic institutional valuation fallback."
-      },
-      "compounder_score": 73.0,
-      "compounder_grade": "GRADE B (Solid Quality)",
-      "compounder_breakdown": {
-        "symbol": "BEPL.NS",
-        "company_name": "Bhansali Engineering Polymers Ltd",
-        "sector": "Diversified/Other",
-        "total_score": 73.0,
-        "max_possible_score": 100.0,
-        "score_percentage": 73.0,
-        "grade": "GRADE B (Solid Quality)",
-        "verdict": "SELECTIVE_COMPOUNDER",
-        "is_vetoed": false,
-        "veto_reason": null,
-        "categories": {
-          "financial_quality": {
-            "name": "Financial Quality",
-            "weight": 20.0,
-            "score": 15.5,
-            "max_score": 20.0,
-            "rating_pct": 77.5,
-            "notes": [
-              "Solid ROCE (23.8% >= 18%) above cost of capital (+5.5/7)",
-              "Healthy ROE (17.3% >= 15%) (+4.5/6)",
-              "Moderate operating margin (18.0%) (+2.5/4)",
-              "Consistent 3-Year ROE track record (18.0% >= 15%) (+3.0/3)"
-            ]
-          },
-          "earnings_growth": {
-            "name": "Earnings Growth",
-            "weight": 15.0,
-            "score": 6.5,
-            "max_score": 15.0,
-            "rating_pct": 43.3,
-            "notes": [
-              "Sluggish revenue CAGR (-2.0% < 6%) (+1.0/7.5)",
-              "Healthy net profit CAGR (10.0% >= 10%) (+5.5/7.5)"
-            ]
-          },
-          "cash_flow": {
-            "name": "Cash Flow",
-            "weight": 15.0,
-            "score": 15.0,
-            "max_score": 15.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "High-integrity cash conversion: 5Y CFO/PAT is 105.3% (+8.0/8)",
-              "Sustained positive Free Cash Flow generation (Latest FCF: \u20b9133 Cr) (+7.0/7)"
-            ]
-          },
-          "valuation": {
-            "name": "Valuation",
-            "weight": 20.0,
-            "score": 12.0,
-            "max_score": 20.0,
-            "rating_pct": 60.0,
-            "notes": [
-              "Attractive valuation: PEG=1.23 or P/E (12.3x) at steep discount to Diversified/Other benchmark (20.0x) (+10.0/10)",
-              "Price to Book (2.4x) justified by return on capital (+5.0/5)",
-              "Strong Margin of Safety (+43.7% discount to intrinsic worth) (+5.0/5)",
-              "CRITICAL VALUE TRAP WARNING: Classic Value Trap: Trailing P/E 12.2x appears cheap, but forward EPS is projected to contract -35.0% NTM. (-8.0 pts)"
-            ]
-          },
-          "balance_sheet": {
-            "name": "Balance Sheet",
-            "weight": 10.0,
-            "score": 10.0,
-            "max_score": 10.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Virtually debt-free balance sheet (D/E: 0.00) (+7.0/7)",
-              "Strong retained earnings buffer and solvency cushions (+3.0/3)"
-            ]
-          },
-          "technicals": {
-            "name": "Technicals",
-            "weight": 10.0,
-            "score": 6.0,
-            "max_score": 10.0,
-            "rating_pct": 60.0,
-            "notes": [
-              "Trading above 200-SMA structural baseline (+2.5/4)",
-              "Consolidating/oversold pullback: RSI (41.3) (+1.5/3)",
-              "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
-            ]
-          },
-          "market_conditions": {
-            "name": "Market Conditions",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Macro Regime is GREEN: Institutional equity tailwind (+3.0/3)",
-              "India VIX (14.5) reflects stable market regime (+2.0/2)"
-            ]
-          },
-          "governance": {
-            "name": "Governance",
-            "weight": 5.0,
-            "score": 3.0,
-            "max_score": 5.0,
-            "rating_pct": 60.0,
-            "notes": [
-              "Zero promoter share pledging (0.0%) (+3.0/3)",
-              "Low institutional participation (FII+DII: 1.7%) (+0/2)"
-            ]
-          }
-        },
-        "summary_verdict": "APPROVED QUALITY EQUITY (73.0/100): Sound fundamentals with manageable valuation/momentum headwind.",
-        "key_strengths": [
-          "Financial Quality: Solid ROCE (23.8% >= 18%) above cost of capital",
-          "Cash Flow: High-integrity cash conversion: 5Y CFO/PAT is 105.3%",
-          "Balance Sheet: Virtually debt-free balance sheet (D/E: 0.00)",
-          "Market Conditions: Macro Regime is GREEN: Institutional equity tailwind"
-        ],
-        "key_risks": [
-          "Earnings Growth: Sluggish revenue CAGR (-2.0% < 6%)",
-          "The company has delivered a poor sales growth of -0.25% over past five years."
-        ],
-        "forward_estimates": {
-          "symbol": "BEPL",
-          "trailing_pe": 12.25,
-          "forward_pe": 18.83,
-          "trailing_eps": 8.95,
-          "forward_eps": 5.82,
-          "peg_ratio": 1.2,
-          "target_median_price": 126.05,
-          "current_price": 109.61,
-          "analyst_upside_pct": 15.0,
-          "recommendation_key": "none",
-          "number_of_analyst_opinions": 0,
-          "forward_growth_pct": -34.97,
-          "is_value_trap": true,
-          "value_trap_reason": "Classic Value Trap: Trailing P/E 12.2x appears cheap, but forward EPS is projected to contract -35.0% NTM.",
-          "as_of_date": "2026-11-25",
-          "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
-        },
-        "event_risk_level": "CLEAN",
-        "invalidation_triggers": [
-          "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 16.7%",
-          "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
-          "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
-          "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
-          "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
-        ]
-      }
-    },
-    {
-      "symbol": "INDIANB.NS",
-      "passed": true,
-      "sector": "Banking",
-      "current_price": 933.0,
-      "sma_200": 869.25,
-      "fair_value_min": 1429.42,
-      "fair_value_max": 1826.49,
-      "fair_value_mid": 1588.25,
-      "margin_of_safety_pct": 41.26,
-      "target_weight_pct": 5.0,
-      "tranche_plan": {
-        "tranche_1_initial": {
-          "pct": 40.0,
-          "price_target": 933.0,
-          "trigger": "Immediate on approval"
-        },
-        "tranche_2_pullback": {
-          "pct": 30.0,
-          "price_target": 886.35,
-          "trigger": "5% dip or 50-EMA test"
-        },
-        "tranche_3_deep_value": {
-          "pct": 30.0,
-          "price_target": 839.7,
-          "trigger": "10% dip or 200-SMA support"
-        }
-      },
-      "thesis_break_triggers": [
-        "Promoter share pledge exceeds 10% or rises > 5% in a single quarter.",
-        "Two consecutive quarters of negative earnings growth or EBITDA margin collapse > 300 bps.",
-        "ROE drops below 12% on trailing 12-month basis.",
-        "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
-      ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
-      "fundamentals": {
-        "symbol": "INDIANB.NS",
-        "market_cap_cr": 126075.8237184,
-        "pe_ratio": 9.54,
-        "pb_ratio": 1.45,
-        "roe_pct": 16.14,
-        "debt_to_equity": "UNKNOWN",
-        "rev_growth_yoy_pct": 14.4,
-        "earnings_growth_yoy_pct": 14.0,
-        "source": "yfinance_info",
-        "as_of_date": "2026-11-17"
-      },
-      "rejection_reasons": [],
-      "unverified_badges": [],
-      "conviction_tier": "HIGH_CONVICTION",
-      "gemini_audit": {
-        "verdict": "APPROVED_HIGH_CONVICTION",
-        "ai_conviction_pct": 80.0,
-        "is_cyclical": false,
-        "moat_assessment": "Moderate economic moat",
-        "multiple_sanity_verdict": "Checked against sector bounds",
-        "recommended_pe_cap": 22.0,
-        "bull_thesis": "Strong balance sheet with 16.14% ROE and +41.3% discount to fair worth.",
-        "bear_risk": "Slower earnings momentum.",
-        "summary": "Algorithmic institutional valuation fallback."
-      },
-      "compounder_score": 89.5,
-      "compounder_grade": "GRADE A (Institutional Compounder)",
-      "compounder_breakdown": {
-        "symbol": "INDIANB.NS",
-        "company_name": "Indian Bank",
-        "sector": "Banking",
-        "total_score": 89.5,
-        "max_possible_score": 100.0,
-        "score_percentage": 89.5,
-        "grade": "GRADE A (Institutional Compounder)",
-        "verdict": "APPROVED_COMPOUNDER",
-        "is_vetoed": false,
-        "veto_reason": null,
-        "categories": {
-          "financial_quality": {
-            "name": "Financial Quality",
-            "weight": 20.0,
-            "score": 16.5,
-            "max_score": 20.0,
-            "rating_pct": 82.5,
-            "notes": [
-              "Bank ROE (15.4%) healthy (+5.0/7)",
-              "Healthy ROE (15.4% >= 15%) (+4.5/6)",
-              "High operating margin (7.0% >= 20%) (+4.0/4)",
-              "Consistent 3-Year ROE track record (16.0% >= 15%) (+3.0/3)"
-            ]
-          },
-          "earnings_growth": {
-            "name": "Earnings Growth",
-            "weight": 15.0,
-            "score": 13.0,
-            "max_score": 15.0,
-            "rating_pct": 86.7,
-            "notes": [
-              "Steady revenue CAGR (14.0% >= 10%) (+5.5/7.5)",
-              "Robust net profit CAGR (30.0% >= 15%) (+7.5/7.5)"
-            ]
-          },
-          "cash_flow": {
-            "name": "Cash Flow",
-            "weight": 15.0,
-            "score": 13.5,
-            "max_score": 15.0,
-            "rating_pct": 90.0,
-            "notes": [
-              "Banking liquidity & operating cash conversion validated (+7.0/8)",
-              "Bank statutory liquidity & capital ratios sound (+6.5/7)"
-            ]
-          },
-          "valuation": {
-            "name": "Valuation",
-            "weight": 20.0,
-            "score": 20.0,
-            "max_score": 20.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Attractive valuation: PEG=0.32 or P/E (9.5x) at steep discount to Banking benchmark (16.0x) (+10.0/10)",
-              "Price to Book (1.4x) justified by return on capital (+5.0/5)",
-              "Strong Margin of Safety (+41.3% discount to intrinsic worth) (+5.0/5)"
-            ]
-          },
-          "balance_sheet": {
-            "name": "Balance Sheet",
-            "weight": 10.0,
-            "score": 9.0,
-            "max_score": 10.0,
-            "rating_pct": 90.0,
-            "notes": [
-              "Regulated banking balance sheet with institutional deposit franchise (+9.0/10)"
-            ]
-          },
-          "technicals": {
-            "name": "Technicals",
-            "weight": 10.0,
-            "score": 7.5,
-            "max_score": 10.0,
-            "rating_pct": 75.0,
-            "notes": [
-              "Trading above 200-SMA structural baseline (+2.5/4)",
-              "Healthy momentum: RSI (63.6) in constructive accumulation zone (+3.0/3)",
-              "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
-            ]
-          },
-          "market_conditions": {
-            "name": "Market Conditions",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Macro Regime is GREEN: Institutional equity tailwind (+3.0/3)",
-              "India VIX (14.5) reflects stable market regime (+2.0/2)"
-            ]
-          },
-          "governance": {
-            "name": "Governance",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Zero promoter share pledging (0.0%) (+3.0/3)",
-              "Strong institutional ownership (FII+DII: 23.6%) (+2.0/2)"
-            ]
-          }
-        },
-        "summary_verdict": "HIGH CONVICTION COMPOUNDER (89.5/100): Exceptional ROCE, cash conversion, and balance sheet strength.",
-        "key_strengths": [
-          "Financial Quality: Bank ROE (15.4%) healthy",
-          "Earnings Growth: Steady revenue CAGR (14.0% >= 10%)",
-          "Cash Flow: Banking liquidity & operating cash conversion validated",
-          "Valuation: Attractive valuation: PEG=0.32 or P/E (9.5x) at steep discount to Banking benchmark (16.0x)"
-        ],
-        "key_risks": [
-          "Company has low interest coverage ratio.",
-          "The company has delivered a poor sales growth of 11.5% over past five years."
-        ],
-        "forward_estimates": {
-          "symbol": "INDIANB",
-          "trailing_pe": 9.51,
-          "forward_pe": 8.15,
-          "trailing_eps": 98.13,
-          "forward_eps": 114.48,
-          "peg_ratio": 1.2,
-          "target_median_price": 1000.0,
-          "current_price": 933.0,
-          "analyst_upside_pct": 7.18,
-          "recommendation_key": "none",
-          "number_of_analyst_opinions": 16,
-          "forward_growth_pct": 16.66,
-          "is_value_trap": false,
-          "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
-          "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
-        },
-        "event_risk_level": "CLEAN",
-        "invalidation_triggers": [
-          "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 12.0%",
-          "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
-          "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
-          "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
-          "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
-        ]
-      }
-    },
-    {
-      "symbol": "AUTOAXLES.NS",
-      "passed": true,
-      "sector": "Diversified/Other",
-      "current_price": 1776.3,
-      "sma_200": 1764.93,
-      "fair_value_min": 2599.46,
-      "fair_value_max": 3321.53,
-      "fair_value_mid": 2888.29,
-      "margin_of_safety_pct": 38.5,
-      "target_weight_pct": 5.0,
-      "tranche_plan": {
-        "tranche_1_initial": {
-          "pct": 40.0,
-          "price_target": 1776.300048828125,
-          "trigger": "Immediate on approval"
-        },
-        "tranche_2_pullback": {
-          "pct": 30.0,
-          "price_target": 1687.49,
-          "trigger": "5% dip or 50-EMA test"
-        },
-        "tranche_3_deep_value": {
-          "pct": 30.0,
-          "price_target": 1598.67,
-          "trigger": "10% dip or 200-SMA support"
-        }
-      },
-      "thesis_break_triggers": [
-        "Promoter share pledge exceeds 10% or rises > 5% in a single quarter.",
-        "Two consecutive quarters of negative earnings growth or EBITDA margin collapse > 300 bps.",
-        "ROE drops below 12% on trailing 12-month basis.",
-        "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
-      ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
-      "fundamentals": {
-        "symbol": "AUTOAXLES.NS",
-        "market_cap_cr": 2684.340224,
-        "pe_ratio": 13.53,
-        "pb_ratio": 2.32,
-        "roe_pct": 18.35,
-        "debt_to_equity": 0.01,
-        "rev_growth_yoy_pct": 43.5,
-        "earnings_growth_yoy_pct": 67.3,
-        "source": "yfinance_info",
-        "as_of_date": "2026-11-25"
-      },
-      "rejection_reasons": [],
-      "unverified_badges": [],
-      "conviction_tier": "QUALITY_COMPOUNDER",
-      "gemini_audit": {
-        "verdict": "APPROVED_HIGH_CONVICTION",
-        "ai_conviction_pct": 80.0,
-        "is_cyclical": false,
-        "moat_assessment": "Moderate economic moat",
-        "multiple_sanity_verdict": "Checked against sector bounds",
-        "recommended_pe_cap": 22.0,
-        "bull_thesis": "Strong balance sheet with 18.35% ROE and +38.5% discount to fair worth.",
-        "bear_risk": "Slower earnings momentum.",
-        "summary": "Algorithmic institutional valuation fallback."
-      },
-      "compounder_score": 61.0,
-      "compounder_grade": "GRADE C (Mediocre / Cyclical)",
-      "compounder_breakdown": {
-        "symbol": "AUTOAXLES.NS",
-        "company_name": "Automotive Axles Ltd",
-        "sector": "Diversified/Other",
-        "total_score": 61.0,
-        "max_possible_score": 100.0,
-        "score_percentage": 61.0,
-        "grade": "GRADE C (Mediocre / Cyclical)",
-        "verdict": "REJECTED_VALUE_TRAP",
-        "is_vetoed": false,
-        "veto_reason": null,
-        "categories": {
-          "financial_quality": {
-            "name": "Financial Quality",
-            "weight": 20.0,
-            "score": 1.0,
-            "max_score": 20.0,
-            "rating_pct": 5.0,
-            "notes": [
-              "Weak ROCE (0.0% < 13%) shows poor capital efficiency (+0/7)",
-              "Sub-par ROE (0.0% < 12%) (+0/6)",
-              "Slim operating margin (11.0%) (+1.0/4)",
-              "Volatile historical returns (+0/3)"
-            ]
-          },
-          "earnings_growth": {
-            "name": "Earnings Growth",
-            "weight": 15.0,
-            "score": 1.5,
-            "max_score": 15.0,
-            "rating_pct": 10.0,
-            "notes": [
-              "Sluggish revenue CAGR (0.0% < 6%) (+1.0/7.5)",
-              "Stagnant/declining profit growth (0.0% < 6%) (+0.5/7.5)"
-            ]
-          },
-          "cash_flow": {
-            "name": "Cash Flow",
-            "weight": 15.0,
-            "score": 15.0,
-            "max_score": 15.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "High-integrity cash conversion: 5Y CFO/PAT is 90.9% (+8.0/8)",
-              "Sustained positive Free Cash Flow generation (Latest FCF: \u20b9101 Cr) (+7.0/7)"
-            ]
-          },
-          "valuation": {
-            "name": "Valuation",
-            "weight": 20.0,
-            "score": 17.0,
-            "max_score": 20.0,
-            "rating_pct": 85.0,
-            "notes": [
-              "Fairly valued: PEG=4.00, P/E (20.0x) aligned with sector (+7.0/10)",
-              "Price to Book (3.0x) justified by return on capital (+5.0/5)",
-              "Strong Margin of Safety (+38.5% discount to intrinsic worth) (+5.0/5)"
-            ]
-          },
-          "balance_sheet": {
-            "name": "Balance Sheet",
-            "weight": 10.0,
-            "score": 10.0,
-            "max_score": 10.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Virtually debt-free balance sheet (D/E: 0.01) (+7.0/7)",
-              "Strong retained earnings buffer and solvency cushions (+3.0/3)"
-            ]
-          },
-          "technicals": {
-            "name": "Technicals",
-            "weight": 10.0,
-            "score": 7.5,
-            "max_score": 10.0,
-            "rating_pct": 75.0,
-            "notes": [
-              "Trading above 200-SMA structural baseline (+2.5/4)",
-              "Healthy momentum: RSI (63.7) in constructive accumulation zone (+3.0/3)",
-              "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
-            ]
-          },
-          "market_conditions": {
-            "name": "Market Conditions",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Macro Regime is GREEN: Institutional equity tailwind (+3.0/3)",
-              "India VIX (14.5) reflects stable market regime (+2.0/2)"
-            ]
-          },
-          "governance": {
-            "name": "Governance",
-            "weight": 5.0,
-            "score": 4.0,
-            "max_score": 5.0,
-            "rating_pct": 80.0,
-            "notes": [
-              "Zero promoter share pledging (0.0%) (+3.0/3)",
-              "Moderate institutional backing (FII+DII: 16.2%) (+1.0/2)"
-            ]
-          }
-        },
-        "summary_verdict": "CAUTION (61.0/100): Cyclical or low-growth profile. Vulnerable to value-trap underperformance.",
-        "key_strengths": [
-          "Cash Flow: High-integrity cash conversion: 5Y CFO/PAT is 90.9%",
-          "Valuation: Fairly valued: PEG=4.00, P/E (20.0x) aligned with sector",
-          "Balance Sheet: Virtually debt-free balance sheet (D/E: 0.01)",
-          "Technicals: Trading above 200-SMA structural baseline"
-        ],
-        "key_risks": [
-          "Financial Quality: Weak ROCE (0.0% < 13%) shows poor capital efficiency",
-          "Earnings Growth: Sluggish revenue CAGR (0.0% < 6%)"
-        ],
-        "forward_estimates": {
-          "symbol": "AUTOAXLES",
-          "trailing_pe": 13.53,
-          "forward_pe": 12.86,
-          "trailing_eps": 131.3,
-          "forward_eps": 138.1,
-          "peg_ratio": 1.2,
-          "target_median_price": 2210.0,
-          "current_price": 1776.3,
-          "analyst_upside_pct": 24.42,
-          "recommendation_key": "none",
-          "number_of_analyst_opinions": 1,
-          "forward_growth_pct": 5.18,
-          "is_value_trap": false,
-          "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
-          "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
-        },
-        "event_risk_level": "CLEAN",
-        "invalidation_triggers": [
-          "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 12.0%",
-          "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
-          "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
-          "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
-          "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
-        ]
-      }
-    },
-    {
-      "symbol": "DEEPAKFERT.NS",
-      "passed": true,
-      "sector": "Diversified/Other",
-      "current_price": 1416.5,
-      "sma_200": 1303.09,
-      "fair_value_min": 1812.97,
-      "fair_value_max": 2316.57,
-      "fair_value_mid": 2014.41,
-      "margin_of_safety_pct": 29.68,
-      "target_weight_pct": 5.0,
-      "tranche_plan": {
-        "tranche_1_initial": {
-          "pct": 40.0,
-          "price_target": 1416.5,
-          "trigger": "Immediate on approval"
-        },
-        "tranche_2_pullback": {
-          "pct": 30.0,
-          "price_target": 1345.67,
-          "trigger": "5% dip or 50-EMA test"
-        },
-        "tranche_3_deep_value": {
-          "pct": 30.0,
-          "price_target": 1274.85,
-          "trigger": "10% dip or 200-SMA support"
-        }
-      },
-      "thesis_break_triggers": [
-        "Promoter share pledge exceeds 10% or rises > 5% in a single quarter.",
-        "Two consecutive quarters of negative earnings growth or EBITDA margin collapse > 300 bps.",
-        "ROE drops below 12% on trailing 12-month basis.",
-        "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
-      ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
-      "fundamentals": {
-        "symbol": "DEEPAKFERT.NS",
-        "market_cap_cr": 18036.1232384,
-        "pe_ratio": 15.47,
-        "pb_ratio": 2.63,
-        "roe_pct": "UNKNOWN",
-        "debt_to_equity": 0.76,
-        "rev_growth_yoy_pct": 22.5,
-        "earnings_growth_yoy_pct": 101.6,
-        "source": "yfinance_info",
-        "as_of_date": "2026-11-18"
-      },
-      "rejection_reasons": [],
-      "unverified_badges": [
-        "\u26a0\ufe0f ROE Unverified"
-      ],
-      "conviction_tier": "QUALITY_COMPOUNDER",
-      "gemini_audit": {
-        "verdict": "APPROVED_HIGH_CONVICTION",
-        "ai_conviction_pct": 80.0,
-        "is_cyclical": false,
-        "moat_assessment": "Moderate economic moat",
-        "multiple_sanity_verdict": "Checked against sector bounds",
-        "recommended_pe_cap": 22.0,
-        "bull_thesis": "Strong balance sheet with UNKNOWN% ROE and +29.7% discount to fair worth.",
-        "bear_risk": "Slower earnings momentum.",
-        "summary": "Algorithmic institutional valuation fallback."
-      },
-      "compounder_score": 67.0,
-      "compounder_grade": "GRADE B (Solid Quality)",
-      "compounder_breakdown": {
-        "symbol": "DEEPAKFERT.NS",
-        "company_name": "Deepak Fertilisers & Petrochemicals Corp Ltd",
-        "sector": "Diversified/Other",
-        "total_score": 67.0,
-        "max_possible_score": 100.0,
-        "score_percentage": 67.0,
-        "grade": "GRADE B (Solid Quality)",
-        "verdict": "SELECTIVE_COMPOUNDER",
-        "is_vetoed": false,
-        "veto_reason": null,
-        "categories": {
-          "financial_quality": {
-            "name": "Financial Quality",
-            "weight": 20.0,
-            "score": 4.0,
-            "max_score": 20.0,
-            "rating_pct": 20.0,
-            "notes": [
-              "Weak ROCE (11.4% < 13%) shows poor capital efficiency (+0/7)",
-              "Sub-par ROE (11.1% < 12%) (+0/6)",
-              "Moderate operating margin (19.0%) (+2.5/4)",
-              "Stable 3-Year ROE (12.0%) (+1.5/3)"
-            ]
-          },
-          "earnings_growth": {
-            "name": "Earnings Growth",
-            "weight": 15.0,
-            "score": 13.0,
-            "max_score": 15.0,
-            "rating_pct": 86.7,
-            "notes": [
-              "High revenue CAGR (15.0% >= 15%) (+7.5/7.5)",
-              "Healthy net profit CAGR (13.0% >= 10%) (+5.5/7.5)"
-            ]
-          },
-          "cash_flow": {
-            "name": "Cash Flow",
-            "weight": 15.0,
-            "score": 8.0,
-            "max_score": 15.0,
-            "rating_pct": 53.3,
-            "notes": [
-              "High-integrity cash conversion: 5Y CFO/PAT is 99.6% (+8.0/8)",
-              "Negative Free Cash Flow (\u20b9-1,363 Cr) due to heavy capex/working capital (+0/7)"
-            ]
-          },
-          "valuation": {
-            "name": "Valuation",
-            "weight": 20.0,
-            "score": 20.0,
-            "max_score": 20.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Attractive valuation: PEG=1.18 or P/E (15.4x) at steep discount to Diversified/Other benchmark (20.0x) (+10.0/10)",
-              "Price to Book (2.4x) justified by return on capital (+5.0/5)",
-              "Strong Margin of Safety (+29.7% discount to intrinsic worth) (+5.0/5)",
-              "Consensus EPS Growth (+34.5%) & Analyst Upside (+27.1%) (+2.0 pts)"
-            ]
-          },
-          "balance_sheet": {
-            "name": "Balance Sheet",
-            "weight": 10.0,
-            "score": 4.5,
-            "max_score": 10.0,
-            "rating_pct": 45.0,
-            "notes": [
-              "Moderate leverage (D/E: 0.72) (+3.0/7)",
-              "Adequate operational liquidity (+1.5/3)"
-            ]
-          },
-          "technicals": {
-            "name": "Technicals",
-            "weight": 10.0,
-            "score": 7.5,
-            "max_score": 10.0,
-            "rating_pct": 75.0,
-            "notes": [
-              "Trading above 200-SMA structural baseline (+2.5/4)",
-              "Healthy momentum: RSI (62.6) in constructive accumulation zone (+3.0/3)",
-              "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
-            ]
-          },
-          "market_conditions": {
-            "name": "Market Conditions",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Macro Regime is GREEN: Institutional equity tailwind (+3.0/3)",
-              "India VIX (14.5) reflects stable market regime (+2.0/2)"
-            ]
-          },
-          "governance": {
-            "name": "Governance",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Zero promoter share pledging (0.0%) (+3.0/3)",
-              "Strong institutional ownership (FII+DII: 24.6%) (+2.0/2)"
-            ]
-          }
-        },
-        "summary_verdict": "APPROVED QUALITY EQUITY (67.0/100): Sound fundamentals with manageable valuation/momentum headwind.",
-        "key_strengths": [
-          "Earnings Growth: High revenue CAGR (15.0% >= 15%)",
-          "Valuation: Attractive valuation: PEG=1.18 or P/E (15.4x) at steep discount to Diversified/Other benchmark (20.0x)",
-          "Technicals: Trading above 200-SMA structural baseline",
-          "Market Conditions: Macro Regime is GREEN: Institutional equity tailwind"
-        ],
-        "key_risks": [
-          "Financial Quality: Weak ROCE (11.4% < 13%) shows poor capital efficiency",
-          "Company has a low return on equity of 11.5% over last 3 years."
-        ],
-        "forward_estimates": {
-          "symbol": "DEEPAKFERT",
-          "trailing_pe": 15.35,
-          "forward_pe": 11.41,
-          "trailing_eps": 92.26,
-          "forward_eps": 124.13,
-          "peg_ratio": 0.98,
-          "target_median_price": 1801.0,
-          "current_price": 1416.5,
-          "analyst_upside_pct": 27.14,
-          "recommendation_key": "strong_buy",
-          "number_of_analyst_opinions": 3,
-          "forward_growth_pct": 34.55,
-          "is_value_trap": false,
-          "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
-          "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
-        },
-        "event_risk_level": "CLEAN",
-        "invalidation_triggers": [
-          "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 12.0%",
-          "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
-          "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
-          "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
-          "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
-        ]
-      }
-    },
-    {
-      "symbol": "CONFIPET.NS",
-      "passed": true,
-      "sector": "Diversified/Other",
-      "current_price": 64.48,
-      "sma_200": 63.77,
-      "fair_value_min": 78.96,
-      "fair_value_max": 100.89,
-      "fair_value_mid": 87.73,
-      "margin_of_safety_pct": 26.5,
-      "target_weight_pct": 5.0,
-      "tranche_plan": {
-        "tranche_1_initial": {
-          "pct": 40.0,
-          "price_target": 64.4800033569336,
-          "trigger": "Immediate on approval"
-        },
-        "tranche_2_pullback": {
-          "pct": 30.0,
-          "price_target": 61.26,
-          "trigger": "5% dip or 50-EMA test"
-        },
-        "tranche_3_deep_value": {
-          "pct": 30.0,
-          "price_target": 58.03,
-          "trigger": "10% dip or 200-SMA support"
-        }
-      },
-      "thesis_break_triggers": [
-        "Promoter share pledge exceeds 10% or rises > 5% in a single quarter.",
-        "Two consecutive quarters of negative earnings growth or EBITDA margin collapse > 300 bps.",
-        "ROE drops below 12% on trailing 12-month basis.",
-        "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
-      ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
-      "fundamentals": {
-        "symbol": "CONFIPET.NS",
-        "market_cap_cr": 2212.7253504,
-        "pe_ratio": 16.17,
-        "pb_ratio": 1.56,
-        "roe_pct": "UNKNOWN",
-        "debt_to_equity": 0.49,
-        "rev_growth_yoy_pct": 116.6,
-        "earnings_growth_yoy_pct": 204.9,
-        "source": "yfinance_info",
-        "as_of_date": "2026-11-18"
-      },
-      "rejection_reasons": [],
-      "unverified_badges": [
-        "\u26a0\ufe0f ROE Unverified"
-      ],
-      "conviction_tier": "QUALITY_COMPOUNDER",
-      "gemini_audit": {
-        "verdict": "APPROVED_HIGH_CONVICTION",
-        "ai_conviction_pct": 80.0,
-        "is_cyclical": false,
-        "moat_assessment": "Moderate economic moat",
-        "multiple_sanity_verdict": "Checked against sector bounds",
-        "recommended_pe_cap": 22.0,
-        "bull_thesis": "Strong balance sheet with UNKNOWN% ROE and +26.5% discount to fair worth.",
-        "bear_risk": "Slower earnings momentum.",
-        "summary": "Algorithmic institutional valuation fallback."
-      },
-      "compounder_score": 67.5,
-      "compounder_grade": "GRADE B (Solid Quality)",
-      "compounder_breakdown": {
-        "symbol": "CONFIPET.NS",
-        "company_name": "Confidence Petroleum India Ltd",
-        "sector": "Diversified/Other",
-        "total_score": 67.5,
-        "max_possible_score": 100.0,
-        "score_percentage": 67.5,
-        "grade": "GRADE B (Solid Quality)",
-        "verdict": "SELECTIVE_COMPOUNDER",
-        "is_vetoed": false,
-        "veto_reason": null,
-        "categories": {
-          "financial_quality": {
-            "name": "Financial Quality",
-            "weight": 20.0,
-            "score": 1.0,
-            "max_score": 20.0,
-            "rating_pct": 5.0,
-            "notes": [
-              "Weak ROCE (9.1% < 13%) shows poor capital efficiency (+0/7)",
-              "Sub-par ROE (6.9% < 12%) (+0/6)",
-              "Slim operating margin (7.0%) (+1.0/4)",
-              "Volatile historical returns (+0/3)"
-            ]
-          },
-          "earnings_growth": {
-            "name": "Earnings Growth",
-            "weight": 15.0,
-            "score": 13.0,
-            "max_score": 15.0,
-            "rating_pct": 86.7,
-            "notes": [
-              "High revenue CAGR (40.0% >= 15%) (+7.5/7.5)",
-              "Healthy net profit CAGR (14.0% >= 10%) (+5.5/7.5)"
-            ]
-          },
-          "cash_flow": {
-            "name": "Cash Flow",
-            "weight": 15.0,
-            "score": 15.0,
-            "max_score": 15.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "High-integrity cash conversion: 5Y CFO/PAT is 114.5% (+8.0/8)",
-              "Sustained positive Free Cash Flow generation (Latest FCF: \u20b9285 Cr) (+7.0/7)"
-            ]
-          },
-          "valuation": {
-            "name": "Valuation",
-            "weight": 20.0,
-            "score": 20.0,
-            "max_score": 20.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Attractive valuation: PEG=0.84 or P/E (11.7x) at steep discount to Diversified/Other benchmark (20.0x) (+10.0/10)",
-              "Price to Book (1.4x) justified by return on capital (+5.0/5)",
-              "Strong Margin of Safety (+26.5% discount to intrinsic worth) (+5.0/5)"
-            ]
-          },
-          "balance_sheet": {
-            "name": "Balance Sheet",
-            "weight": 10.0,
-            "score": 4.5,
-            "max_score": 10.0,
-            "rating_pct": 45.0,
-            "notes": [
-              "Moderate leverage (D/E: 0.84) (+3.0/7)",
-              "Adequate operational liquidity (+1.5/3)"
-            ]
-          },
-          "technicals": {
-            "name": "Technicals",
-            "weight": 10.0,
-            "score": 6.0,
-            "max_score": 10.0,
-            "rating_pct": 60.0,
-            "notes": [
-              "Trading above 200-SMA structural baseline (+2.5/4)",
-              "Consolidating/oversold pullback: RSI (42.7) (+1.5/3)",
-              "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
-            ]
-          },
-          "market_conditions": {
-            "name": "Market Conditions",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Macro Regime is GREEN: Institutional equity tailwind (+3.0/3)",
-              "India VIX (14.5) reflects stable market regime (+2.0/2)"
-            ]
-          },
-          "governance": {
-            "name": "Governance",
-            "weight": 5.0,
-            "score": 3.0,
-            "max_score": 5.0,
-            "rating_pct": 60.0,
-            "notes": [
-              "Zero promoter share pledging (0.0%) (+3.0/3)",
-              "Low institutional participation (FII+DII: 3.2%) (+0/2)"
-            ]
-          }
-        },
-        "summary_verdict": "APPROVED QUALITY EQUITY (67.5/100): Sound fundamentals with manageable valuation/momentum headwind.",
-        "key_strengths": [
-          "Earnings Growth: High revenue CAGR (40.0% >= 15%)",
-          "Cash Flow: High-integrity cash conversion: 5Y CFO/PAT is 114.5%",
-          "Valuation: Attractive valuation: PEG=0.84 or P/E (11.7x) at steep discount to Diversified/Other benchmark (20.0x)",
-          "Market Conditions: Macro Regime is GREEN: Institutional equity tailwind"
-        ],
-        "key_risks": [
-          "Financial Quality: Weak ROCE (9.1% < 13%) shows poor capital efficiency",
-          "Company has a low return on equity of 8.03% over last 3 years.",
-          "Dividend payout has been low at 1.01% of profits over last 3 years"
-        ],
-        "forward_estimates": {
-          "symbol": "CONFIPET",
-          "trailing_pe": 15.92,
-          "forward_pe": 15.92,
-          "trailing_eps": 4.05,
-          "forward_eps": 4.05,
-          "peg_ratio": 1.2,
-          "target_median_price": 74.15,
-          "current_price": 64.48,
-          "analyst_upside_pct": 15.0,
-          "recommendation_key": "none",
-          "number_of_analyst_opinions": 0,
-          "forward_growth_pct": 0.0,
-          "is_value_trap": false,
-          "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
-          "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
-        },
-        "event_risk_level": "CLEAN",
-        "invalidation_triggers": [
-          "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 12.0%",
-          "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
-          "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
-          "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
-          "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
-        ]
-      }
-    },
-    {
-      "symbol": "HEROMOTOCO.NS",
-      "passed": true,
-      "sector": "Auto",
-      "current_price": 5535.0,
-      "sma_200": 5259.8,
-      "fair_value_min": 6754.57,
-      "fair_value_max": 8630.84,
-      "fair_value_mid": 7505.08,
-      "margin_of_safety_pct": 26.25,
-      "target_weight_pct": 5.0,
-      "tranche_plan": {
-        "tranche_1_initial": {
-          "pct": 40.0,
-          "price_target": 5535.0,
-          "trigger": "Immediate on approval"
-        },
-        "tranche_2_pullback": {
-          "pct": 30.0,
-          "price_target": 5258.25,
-          "trigger": "5% dip or 50-EMA test"
-        },
-        "tranche_3_deep_value": {
-          "pct": 30.0,
-          "price_target": 4981.5,
-          "trigger": "10% dip or 200-SMA support"
-        }
-      },
-      "thesis_break_triggers": [
-        "Promoter share pledge exceeds 10% or rises > 5% in a single quarter.",
-        "Two consecutive quarters of negative earnings growth or EBITDA margin collapse > 300 bps.",
-        "ROE drops below 12% on trailing 12-month basis.",
-        "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
-      ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
-      "fundamentals": {
-        "symbol": "HEROMOTOCO.NS",
-        "market_cap_cr": 106666.2363136,
-        "pe_ratio": 17.7,
-        "pb_ratio": 4.56,
-        "roe_pct": 26.93,
-        "debt_to_equity": 0.06,
-        "rev_growth_yoy_pct": 22.5,
-        "earnings_growth_yoy_pct": 42.2,
-        "source": "yfinance_info",
-        "as_of_date": "2026-11-17"
-      },
-      "rejection_reasons": [],
-      "unverified_badges": [],
-      "conviction_tier": "HIGH_CONVICTION",
-      "gemini_audit": null,
-      "compounder_score": 94.0,
-      "compounder_grade": "GRADE A (Institutional Compounder)",
-      "compounder_breakdown": {
-        "symbol": "HEROMOTOCO.NS",
-        "company_name": "Hero MotoCorp Ltd",
-        "sector": "Auto",
-        "total_score": 94.0,
-        "max_possible_score": 100.0,
-        "score_percentage": 94.0,
-        "grade": "GRADE A (Institutional Compounder)",
-        "verdict": "APPROVED_COMPOUNDER",
-        "is_vetoed": false,
-        "veto_reason": null,
-        "categories": {
-          "financial_quality": {
-            "name": "Financial Quality",
-            "weight": 20.0,
-            "score": 18.5,
-            "max_score": 20.0,
-            "rating_pct": 92.5,
-            "notes": [
-              "Exceptional ROCE (35.2% >= 25%) indicates strong economic moat (+7.0/7)",
-              "Top-quartile ROE (28.1% >= 20%) (+6.0/6)",
-              "Moderate operating margin (14.0%) (+2.5/4)",
-              "Consistent 3-Year ROE track record (25.0% >= 15%) (+3.0/3)"
-            ]
-          },
-          "earnings_growth": {
-            "name": "Earnings Growth",
-            "weight": 15.0,
-            "score": 13.0,
-            "max_score": 15.0,
-            "rating_pct": 86.7,
-            "notes": [
-              "Steady revenue CAGR (12.0% >= 10%) (+5.5/7.5)",
-              "Robust net profit CAGR (28.0% >= 15%) (+7.5/7.5)"
-            ]
-          },
-          "cash_flow": {
-            "name": "Cash Flow",
-            "weight": 15.0,
-            "score": 15.0,
-            "max_score": 15.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "High-integrity cash conversion: 5Y CFO/PAT is 97.9% (+8.0/8)",
-              "Sustained positive Free Cash Flow generation (Latest FCF: \u20b97,227 Cr) (+7.0/7)"
-            ]
-          },
-          "valuation": {
-            "name": "Valuation",
-            "weight": 20.0,
-            "score": 20.0,
-            "max_score": 20.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Attractive valuation: PEG=0.65 or P/E (18.2x) at steep discount to Auto benchmark (22.0x) (+10.0/10)",
-              "Price to Book (4.7x) justified by return on capital (+5.0/5)",
-              "Strong Margin of Safety (+26.2% discount to intrinsic worth) (+5.0/5)"
-            ]
-          },
-          "balance_sheet": {
-            "name": "Balance Sheet",
-            "weight": 10.0,
-            "score": 10.0,
-            "max_score": 10.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Virtually debt-free balance sheet (D/E: 0.06) (+7.0/7)",
-              "Strong retained earnings buffer and solvency cushions (+3.0/3)"
-            ]
-          },
-          "technicals": {
-            "name": "Technicals",
-            "weight": 10.0,
-            "score": 7.5,
-            "max_score": 10.0,
-            "rating_pct": 75.0,
-            "notes": [
-              "Trading above 200-SMA structural baseline (+2.5/4)",
-              "Healthy momentum: RSI (60.6) in constructive accumulation zone (+3.0/3)",
-              "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
-            ]
-          },
-          "market_conditions": {
-            "name": "Market Conditions",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Macro Regime is GREEN: Institutional equity tailwind (+3.0/3)",
-              "India VIX (14.5) reflects stable market regime (+2.0/2)"
-            ]
-          },
-          "governance": {
-            "name": "Governance",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Zero promoter share pledging (0.0%) (+3.0/3)",
-              "Strong institutional ownership (FII+DII: 56.1%) (+2.0/2)"
-            ]
-          }
-        },
-        "summary_verdict": "HIGH CONVICTION COMPOUNDER (94.0/100): Exceptional ROCE, cash conversion, and balance sheet strength.",
-        "key_strengths": [
-          "Financial Quality: Exceptional ROCE (35.2% >= 25%) indicates strong economic moat",
-          "Earnings Growth: Steady revenue CAGR (12.0% >= 10%)",
-          "Cash Flow: High-integrity cash conversion: 5Y CFO/PAT is 97.9%",
-          "Valuation: Attractive valuation: PEG=0.65 or P/E (18.2x) at steep discount to Auto benchmark (22.0x)"
-        ],
-        "key_risks": [
-          "The company has delivered a poor sales growth of 8.90% over past five years."
-        ],
-        "forward_estimates": {
-          "symbol": "HEROMOTOCO",
-          "trailing_pe": 18.47,
-          "forward_pe": 17.19,
-          "trailing_eps": 299.65,
-          "forward_eps": 322.07,
-          "peg_ratio": 1.2,
-          "target_median_price": 6000.0,
-          "current_price": 5535.0,
-          "analyst_upside_pct": 8.4,
-          "recommendation_key": "none",
-          "number_of_analyst_opinions": 38,
-          "forward_growth_pct": 7.48,
-          "is_value_trap": false,
-          "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
-          "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
-        },
-        "event_risk_level": "CLEAN",
-        "invalidation_triggers": [
-          "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 24.6%",
-          "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
-          "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
-          "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
-          "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
-        ]
-      }
-    },
     {
       "symbol": "TCS.NS",
       "passed": true,
       "sector": "IT",
-      "current_price": 2460.0,
-      "sma_200": 2376.2,
-      "fair_value_min": 2745.51,
-      "fair_value_max": 3508.16,
-      "fair_value_mid": 3050.57,
+      "current_price": 2572.5,
+      "sma_200": 2367.25,
+      "fair_value_min": 2871.07,
+      "fair_value_max": 3668.59,
+      "fair_value_mid": 3190.08,
       "margin_of_safety_pct": 19.36,
       "target_weight_pct": 5.0,
       "tranche_plan": {
         "tranche_1_initial": {
           "pct": 40.0,
-          "price_target": 2460.0,
+          "price_target": 2572.5,
           "trigger": "Immediate on approval"
         },
         "tranche_2_pullback": {
           "pct": 30.0,
-          "price_target": 2337.0,
+          "price_target": 2443.88,
           "trigger": "5% dip or 50-EMA test"
         },
         "tranche_3_deep_value": {
           "pct": 30.0,
-          "price_target": 2214.0,
+          "price_target": 2315.25,
           "trigger": "10% dip or 200-SMA support"
         }
       },
@@ -1901,8 +38,8 @@
         "ROE drops below 12% on trailing 12-month basis.",
         "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
       ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
+      "quarterly_review_date": "2027-02-26",
+      "tax_12m_flag_date": "2027-11-29",
       "fundamentals": {
         "symbol": "TCS.NS",
         "market_cap_cr": 870728.9645056,
@@ -1918,16 +55,26 @@
       "rejection_reasons": [],
       "unverified_badges": [],
       "conviction_tier": "HIGH_CONVICTION",
-      "gemini_audit": null,
-      "compounder_score": 86.0,
+      "gemini_audit": {
+        "verdict": "APPROVED_HIGH_CONVICTION",
+        "ai_conviction_pct": 80.0,
+        "is_cyclical": false,
+        "moat_assessment": "Moderate economic moat",
+        "multiple_sanity_verdict": "Checked against sector bounds",
+        "recommended_pe_cap": 22.0,
+        "bull_thesis": "Strong balance sheet with 45.57% ROE and +19.4% discount to fair worth.",
+        "bear_risk": "Slower earnings momentum.",
+        "summary": "Algorithmic institutional valuation fallback."
+      },
+      "compounder_score": 83.0,
       "compounder_grade": "GRADE A (Institutional Compounder)",
       "compounder_breakdown": {
         "symbol": "TCS.NS",
         "company_name": "Tata Consultancy Services Ltd",
         "sector": "IT",
-        "total_score": 86.0,
+        "total_score": 83.0,
         "max_possible_score": 100.0,
-        "score_percentage": 86.0,
+        "score_percentage": 83.0,
         "grade": "GRADE A (Institutional Compounder)",
         "verdict": "APPROVED_COMPOUNDER",
         "is_vetoed": false,
@@ -1971,12 +118,12 @@
           "valuation": {
             "name": "Valuation",
             "weight": 20.0,
-            "score": 14.5,
+            "score": 11.5,
             "max_score": 20.0,
-            "rating_pct": 72.5,
+            "rating_pct": 57.5,
             "notes": [
-              "Attractive valuation: PEG=1.81 or P/E (16.3x) at steep discount to IT benchmark (22.0x) (+10.0/10)",
-              "High Price to Book (7.5x) requires flawless execution (+1.0/5)",
+              "Fairly valued: PEG=1.89, P/E (17.0x) aligned with sector (+7.0/10)",
+              "High Price to Book (7.8x) requires flawless execution (+1.0/5)",
               "Modest Margin of Safety (+19.4%) (+3.5/5)"
             ]
           },
@@ -1999,7 +146,7 @@
             "rating_pct": 75.0,
             "notes": [
               "Trading above 200-SMA structural baseline (+2.5/4)",
-              "Healthy momentum: RSI (57.2) in constructive accumulation zone (+3.0/3)",
+              "Healthy momentum: RSI (62.5) in constructive accumulation zone (+3.0/3)",
               "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
             ]
           },
@@ -2026,7 +173,7 @@
             ]
           }
         },
-        "summary_verdict": "HIGH CONVICTION COMPOUNDER (86.0/100): Exceptional ROCE, cash conversion, and balance sheet strength.",
+        "summary_verdict": "HIGH CONVICTION COMPOUNDER (83.0/100): Exceptional ROCE, cash conversion, and balance sheet strength.",
         "key_strengths": [
           "Financial Quality: Exceptional ROCE (63.0% >= 25%) indicates strong economic moat",
           "Cash Flow: High-integrity cash conversion: 5Y CFO/PAT is 95.3%",
@@ -2034,25 +181,25 @@
           "Technicals: Trading above 200-SMA structural baseline"
         ],
         "key_risks": [
-          "Stock is trading at 7.48 times its book value",
+          "Stock is trading at 7.82 times its book value",
           "The company has delivered a poor sales growth of 10.2% over past five years."
         ],
         "forward_estimates": {
           "symbol": "TCS",
-          "trailing_pe": 17.24,
-          "forward_pe": 15.3,
+          "trailing_pe": 18.03,
+          "forward_pe": 16.0,
           "trailing_eps": 142.66,
           "forward_eps": 160.74,
-          "peg_ratio": 3.23,
-          "target_median_price": 2395.0,
-          "current_price": 2460.0,
-          "analyst_upside_pct": -2.64,
+          "peg_ratio": 2.24,
+          "target_median_price": 2400.0,
+          "current_price": 2572.5,
+          "analyst_upside_pct": -6.71,
           "recommendation_key": "buy",
-          "number_of_analyst_opinions": 40,
+          "number_of_analyst_opinions": 41,
           "forward_growth_pct": 12.67,
           "is_value_trap": false,
           "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
+          "as_of_date": "2026-11-28",
           "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
         },
         "event_risk_level": "CLEAN",
@@ -2069,27 +216,27 @@
       "symbol": "ICICIBANK.NS",
       "passed": true,
       "sector": "Banking",
-      "current_price": 1585.5,
-      "sma_200": 1366.96,
-      "fair_value_min": 1744.61,
-      "fair_value_max": 2229.23,
-      "fair_value_mid": 1938.46,
+      "current_price": 1593.4,
+      "sma_200": 1370.7,
+      "fair_value_min": 1753.31,
+      "fair_value_max": 2240.34,
+      "fair_value_mid": 1948.12,
       "margin_of_safety_pct": 18.21,
       "target_weight_pct": 5.0,
       "tranche_plan": {
         "tranche_1_initial": {
           "pct": 40.0,
-          "price_target": 1585.5,
+          "price_target": 1593.4000244140625,
           "trigger": "Immediate on approval"
         },
         "tranche_2_pullback": {
           "pct": 30.0,
-          "price_target": 1506.22,
+          "price_target": 1513.73,
           "trigger": "5% dip or 50-EMA test"
         },
         "tranche_3_deep_value": {
           "pct": 30.0,
-          "price_target": 1426.95,
+          "price_target": 1434.06,
           "trigger": "10% dip or 200-SMA support"
         }
       },
@@ -2099,8 +246,8 @@
         "ROE drops below 12% on trailing 12-month basis.",
         "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
       ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
+      "quarterly_review_date": "2027-02-26",
+      "tax_12m_flag_date": "2027-11-29",
       "fundamentals": {
         "symbol": "ICICIBANK.NS",
         "market_cap_cr": 1148002.7103232,
@@ -2116,16 +263,26 @@
       "rejection_reasons": [],
       "unverified_badges": [],
       "conviction_tier": "HIGH_CONVICTION",
-      "gemini_audit": null,
-      "compounder_score": 90.5,
+      "gemini_audit": {
+        "verdict": "APPROVED_HIGH_CONVICTION",
+        "ai_conviction_pct": 80.0,
+        "is_cyclical": false,
+        "moat_assessment": "Moderate economic moat",
+        "multiple_sanity_verdict": "Checked against sector bounds",
+        "recommended_pe_cap": 22.0,
+        "bull_thesis": "Strong balance sheet with 16.49% ROE and +18.2% discount to fair worth.",
+        "bear_risk": "Slower earnings momentum.",
+        "summary": "Algorithmic institutional valuation fallback."
+      },
+      "compounder_score": 91.5,
       "compounder_grade": "GRADE A (Institutional Compounder)",
       "compounder_breakdown": {
         "symbol": "ICICIBANK.NS",
         "company_name": "ICICI Bank Ltd",
         "sector": "Banking",
-        "total_score": 90.5,
+        "total_score": 91.5,
         "max_possible_score": 100.0,
-        "score_percentage": 90.5,
+        "score_percentage": 91.5,
         "grade": "GRADE A (Institutional Compounder)",
         "verdict": "APPROVED_COMPOUNDER",
         "is_vetoed": false,
@@ -2173,8 +330,8 @@
             "max_score": 20.0,
             "rating_pct": 92.5,
             "notes": [
-              "Attractive valuation: PEG=0.80 or P/E (19.3x) at steep discount to Banking benchmark (16.0x) (+10.0/10)",
-              "Price to Book (2.9x) justified by return on capital (+5.0/5)",
+              "Attractive valuation: PEG=0.81 or P/E (19.4x) at steep discount to Banking benchmark (16.0x) (+10.0/10)",
+              "Price to Book (3.0x) justified by return on capital (+5.0/5)",
               "Modest Margin of Safety (+18.2%) (+3.5/5)"
             ]
           },
@@ -2191,12 +348,12 @@
           "technicals": {
             "name": "Technicals",
             "weight": 10.0,
-            "score": 8.0,
+            "score": 9.0,
             "max_score": 10.0,
-            "rating_pct": 80.0,
+            "rating_pct": 90.0,
             "notes": [
               "Bullish trend alignment: Price > 50-EMA > 200-SMA (+4.0/4)",
-              "Strong momentum: RSI (65.3) near upper threshold (+2.0/3)",
+              "Healthy momentum: RSI (61.3) in constructive accumulation zone (+3.0/3)",
               "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
             ]
           },
@@ -2223,33 +380,33 @@
             ]
           }
         },
-        "summary_verdict": "HIGH CONVICTION COMPOUNDER (90.5/100): Exceptional ROCE, cash conversion, and balance sheet strength.",
+        "summary_verdict": "HIGH CONVICTION COMPOUNDER (91.5/100): Exceptional ROCE, cash conversion, and balance sheet strength.",
         "key_strengths": [
           "Financial Quality: Bank ROE (15.9%) healthy",
           "Earnings Growth: High revenue CAGR (17.0% >= 15%)",
           "Cash Flow: Banking liquidity & operating cash conversion validated",
-          "Valuation: Attractive valuation: PEG=0.80 or P/E (19.3x) at steep discount to Banking benchmark (16.0x)"
+          "Valuation: Attractive valuation: PEG=0.81 or P/E (19.4x) at steep discount to Banking benchmark (16.0x)"
         ],
         "key_risks": [
-          "Stock is trading at 2.94 times its book value",
+          "Stock is trading at 2.95 times its book value",
           "Company has low interest coverage ratio."
         ],
         "forward_estimates": {
           "symbol": "ICICIBANK",
-          "trailing_pe": 19.47,
-          "forward_pe": 16.14,
+          "trailing_pe": 19.57,
+          "forward_pe": 16.23,
           "trailing_eps": 81.43,
-          "forward_eps": 98.22,
-          "peg_ratio": 0.53,
-          "target_median_price": 1755.0,
-          "current_price": 1585.5,
-          "analyst_upside_pct": 10.69,
+          "forward_eps": 98.19,
+          "peg_ratio": 0.88,
+          "target_median_price": 1770.0,
+          "current_price": 1593.4,
+          "analyst_upside_pct": 11.08,
           "recommendation_key": "strong_buy",
           "number_of_analyst_opinions": 41,
-          "forward_growth_pct": 20.62,
+          "forward_growth_pct": 20.58,
           "is_value_trap": false,
           "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
+          "as_of_date": "2026-11-28",
           "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
         },
         "event_risk_level": "CLEAN",
@@ -2266,27 +423,27 @@
       "symbol": "JSWSTEEL.NS",
       "passed": true,
       "sector": "Metals",
-      "current_price": 1311.9,
-      "sma_200": 1256.12,
-      "fair_value_min": 1443.66,
-      "fair_value_max": 1844.68,
-      "fair_value_mid": 1604.07,
+      "current_price": 1321.2,
+      "sma_200": 1257.54,
+      "fair_value_min": 1453.9,
+      "fair_value_max": 1857.76,
+      "fair_value_mid": 1615.44,
       "margin_of_safety_pct": 18.21,
       "target_weight_pct": 5.0,
       "tranche_plan": {
         "tranche_1_initial": {
           "pct": 40.0,
-          "price_target": 1311.9000244140625,
+          "price_target": 1321.199951171875,
           "trigger": "Immediate on approval"
         },
         "tranche_2_pullback": {
           "pct": 30.0,
-          "price_target": 1246.31,
+          "price_target": 1255.14,
           "trigger": "5% dip or 50-EMA test"
         },
         "tranche_3_deep_value": {
           "pct": 30.0,
-          "price_target": 1180.71,
+          "price_target": 1189.08,
           "trigger": "10% dip or 200-SMA support"
         }
       },
@@ -2296,8 +453,8 @@
         "ROE drops below 12% on trailing 12-month basis.",
         "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
       ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
+      "quarterly_review_date": "2027-02-26",
+      "tax_12m_flag_date": "2027-11-29",
       "fundamentals": {
         "symbol": "JSWSTEEL.NS",
         "market_cap_cr": 325258.6020864,
@@ -2313,7 +470,17 @@
       "rejection_reasons": [],
       "unverified_badges": [],
       "conviction_tier": "QUALITY_COMPOUNDER",
-      "gemini_audit": null,
+      "gemini_audit": {
+        "verdict": "APPROVED_HIGH_CONVICTION",
+        "ai_conviction_pct": 80.0,
+        "is_cyclical": true,
+        "moat_assessment": "No moat (Commodity cyclical)",
+        "multiple_sanity_verdict": "Checked against sector bounds",
+        "recommended_pe_cap": 12.0,
+        "bull_thesis": "Strong balance sheet with 31.93% ROE and +18.2% discount to fair worth.",
+        "bear_risk": "Cyclical downturn in sector or quarterly margin contraction.",
+        "summary": "Algorithmic institutional valuation fallback."
+      },
       "compounder_score": 66.5,
       "compounder_grade": "GRADE B (Solid Quality)",
       "compounder_breakdown": {
@@ -2370,10 +537,10 @@
             "max_score": 20.0,
             "rating_pct": 52.5,
             "notes": [
-              "Attractive valuation: PEG=0.58 or P/E (20.4x) at steep discount to Metals benchmark (22.0x) (+10.0/10)",
-              "Price to Book (2.8x) justified by return on capital (+5.0/5)",
+              "Attractive valuation: PEG=0.59 or P/E (20.6x) at steep discount to Metals benchmark (22.0x) (+10.0/10)",
+              "Price to Book (2.9x) justified by return on capital (+5.0/5)",
               "Modest Margin of Safety (+18.2%) (+3.5/5)",
-              "CRITICAL VALUE TRAP WARNING: Classic Value Trap: Trailing P/E 11.3x appears cheap, but forward EPS is projected to contract -34.9% NTM. (-8.0 pts)"
+              "CRITICAL VALUE TRAP WARNING: Classic Value Trap: Trailing P/E 11.4x appears cheap, but forward EPS is projected to contract -34.9% NTM. (-8.0 pts)"
             ]
           },
           "balance_sheet": {
@@ -2395,7 +562,7 @@
             "rating_pct": 90.0,
             "notes": [
               "Bullish trend alignment: Price > 50-EMA > 200-SMA (+4.0/4)",
-              "Healthy momentum: RSI (52.3) in constructive accumulation zone (+3.0/3)",
+              "Healthy momentum: RSI (54.7) in constructive accumulation zone (+3.0/3)",
               "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
             ]
           },
@@ -2431,624 +598,30 @@
         ],
         "key_risks": [
           "Financial Quality: Weak ROCE (11.0% < 13%) shows poor capital efficiency",
-          "Stock is trading at 2.83 times its book value",
+          "Stock is trading at 2.85 times its book value",
           "Company has a low return on equity of 8.97% over last 3 years."
         ],
         "forward_estimates": {
           "symbol": "JSWSTEEL",
-          "trailing_pe": 11.28,
-          "forward_pe": 17.33,
+          "trailing_pe": 11.36,
+          "forward_pe": 17.45,
           "trailing_eps": 116.3,
           "forward_eps": 75.71,
-          "peg_ratio": 1.2,
+          "peg_ratio": 1.59,
           "target_median_price": 1400.0,
-          "current_price": 1311.9,
-          "analyst_upside_pct": 6.72,
+          "current_price": 1321.2,
+          "analyst_upside_pct": 5.96,
           "recommendation_key": "buy",
           "number_of_analyst_opinions": 35,
           "forward_growth_pct": -34.9,
           "is_value_trap": true,
-          "value_trap_reason": "Classic Value Trap: Trailing P/E 11.3x appears cheap, but forward EPS is projected to contract -34.9% NTM.",
-          "as_of_date": "2026-11-25",
+          "value_trap_reason": "Classic Value Trap: Trailing P/E 11.4x appears cheap, but forward EPS is projected to contract -34.9% NTM.",
+          "as_of_date": "2026-11-28",
           "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
         },
         "event_risk_level": "CLEAN",
         "invalidation_triggers": [
           "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 12.0%",
-          "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
-          "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
-          "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
-          "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
-        ]
-      }
-    },
-    {
-      "symbol": "CEIGALL.NS",
-      "passed": true,
-      "sector": "Diversified/Other",
-      "current_price": 376.3,
-      "sma_200": 339.94,
-      "fair_value_min": 398.01,
-      "fair_value_max": 508.56,
-      "fair_value_mid": 442.23,
-      "margin_of_safety_pct": 14.91,
-      "target_weight_pct": 5.0,
-      "tranche_plan": {
-        "tranche_1_initial": {
-          "pct": 40.0,
-          "price_target": 376.29998779296875,
-          "trigger": "Immediate on approval"
-        },
-        "tranche_2_pullback": {
-          "pct": 30.0,
-          "price_target": 357.48,
-          "trigger": "5% dip or 50-EMA test"
-        },
-        "tranche_3_deep_value": {
-          "pct": 30.0,
-          "price_target": 338.67,
-          "trigger": "10% dip or 200-SMA support"
-        }
-      },
-      "thesis_break_triggers": [
-        "Promoter share pledge exceeds 10% or rises > 5% in a single quarter.",
-        "Two consecutive quarters of negative earnings growth or EBITDA margin collapse > 300 bps.",
-        "ROE drops below 12% on trailing 12-month basis.",
-        "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
-      ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
-      "fundamentals": {
-        "symbol": "CEIGALL.NS",
-        "market_cap_cr": 6741.7280512,
-        "pe_ratio": 18.72,
-        "pb_ratio": 2.92,
-        "roe_pct": 16.86,
-        "debt_to_equity": 0.76,
-        "rev_growth_yoy_pct": 26.8,
-        "earnings_growth_yoy_pct": 64.3,
-        "source": "yfinance_info",
-        "as_of_date": "2026-11-18"
-      },
-      "rejection_reasons": [],
-      "unverified_badges": [],
-      "conviction_tier": "QUALITY_COMPOUNDER",
-      "gemini_audit": null,
-      "compounder_score": 65.5,
-      "compounder_grade": "GRADE B (Solid Quality)",
-      "compounder_breakdown": {
-        "symbol": "CEIGALL.NS",
-        "company_name": "Ceigall India Ltd",
-        "sector": "Diversified/Other",
-        "total_score": 65.5,
-        "max_possible_score": 100.0,
-        "score_percentage": 65.5,
-        "grade": "GRADE B (Solid Quality)",
-        "verdict": "SELECTIVE_COMPOUNDER",
-        "is_vetoed": false,
-        "veto_reason": null,
-        "categories": {
-          "financial_quality": {
-            "name": "Financial Quality",
-            "weight": 20.0,
-            "score": 13.5,
-            "max_score": 20.0,
-            "rating_pct": 67.5,
-            "notes": [
-              "Moderate ROCE (17.0%) (+3.5/7)",
-              "Healthy ROE (15.0% >= 15%) (+4.5/6)",
-              "Moderate operating margin (16.0%) (+2.5/4)",
-              "Consistent 3-Year ROE track record (21.0% >= 15%) (+3.0/3)"
-            ]
-          },
-          "earnings_growth": {
-            "name": "Earnings Growth",
-            "weight": 15.0,
-            "score": 15.0,
-            "max_score": 15.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "High revenue CAGR (36.0% >= 15%) (+7.5/7.5)",
-              "Robust net profit CAGR (22.0% >= 15%) (+7.5/7.5)"
-            ]
-          },
-          "cash_flow": {
-            "name": "Cash Flow",
-            "weight": 15.0,
-            "score": 0.0,
-            "max_score": 15.0,
-            "rating_pct": 0.0,
-            "notes": [
-              "Accrual Warning: 5Y CFO/PAT is -72.3% (<50%) indicates paper earnings (+0/8)",
-              "Negative Free Cash Flow (\u20b9-129 Cr) due to heavy capex/working capital (+0/7)"
-            ]
-          },
-          "valuation": {
-            "name": "Valuation",
-            "weight": 20.0,
-            "score": 18.5,
-            "max_score": 20.0,
-            "rating_pct": 92.5,
-            "notes": [
-              "Attractive valuation: PEG=0.84 or P/E (18.5x) at steep discount to Diversified/Other benchmark (20.0x) (+10.0/10)",
-              "Price to Book (2.9x) justified by return on capital (+5.0/5)",
-              "Modest Margin of Safety (+14.9%) (+3.5/5)"
-            ]
-          },
-          "balance_sheet": {
-            "name": "Balance Sheet",
-            "weight": 10.0,
-            "score": 4.5,
-            "max_score": 10.0,
-            "rating_pct": 45.0,
-            "notes": [
-              "Moderate leverage (D/E: 0.77) (+3.0/7)",
-              "Adequate operational liquidity (+1.5/3)"
-            ]
-          },
-          "technicals": {
-            "name": "Technicals",
-            "weight": 10.0,
-            "score": 6.0,
-            "max_score": 10.0,
-            "rating_pct": 60.0,
-            "notes": [
-              "Trading above 200-SMA structural baseline (+2.5/4)",
-              "Consolidating/oversold pullback: RSI (43.2) (+1.5/3)",
-              "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
-            ]
-          },
-          "market_conditions": {
-            "name": "Market Conditions",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Macro Regime is GREEN: Institutional equity tailwind (+3.0/3)",
-              "India VIX (14.5) reflects stable market regime (+2.0/2)"
-            ]
-          },
-          "governance": {
-            "name": "Governance",
-            "weight": 5.0,
-            "score": 3.0,
-            "max_score": 5.0,
-            "rating_pct": 60.0,
-            "notes": [
-              "Zero promoter share pledging (0.0%) (+3.0/3)",
-              "Low institutional participation (FII+DII: 8.8%) (+0/2)"
-            ]
-          }
-        },
-        "summary_verdict": "APPROVED QUALITY EQUITY (65.5/100): Sound fundamentals with manageable valuation/momentum headwind.",
-        "key_strengths": [
-          "Earnings Growth: High revenue CAGR (36.0% >= 15%)",
-          "Valuation: Attractive valuation: PEG=0.84 or P/E (18.5x) at steep discount to Diversified/Other benchmark (20.0x)",
-          "Market Conditions: Macro Regime is GREEN: Institutional equity tailwind",
-          "Company has delivered good profit growth of 21.8% CAGR over last 5 years"
-        ],
-        "key_risks": [
-          "Cash Flow: Accrual Warning: 5Y CFO/PAT is -72.3% (<50%) indicates paper earnings"
-        ],
-        "forward_estimates": {
-          "symbol": "CEIGALL",
-          "trailing_pe": 18.34,
-          "forward_pe": 15.15,
-          "trailing_eps": 20.52,
-          "forward_eps": 24.83,
-          "peg_ratio": 1.2,
-          "target_median_price": 350.0,
-          "current_price": 376.3,
-          "analyst_upside_pct": -6.99,
-          "recommendation_key": "none",
-          "number_of_analyst_opinions": 3,
-          "forward_growth_pct": 21.02,
-          "is_value_trap": false,
-          "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
-          "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
-        },
-        "event_risk_level": "CLEAN",
-        "invalidation_triggers": [
-          "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 12.0%",
-          "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
-          "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
-          "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
-          "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
-        ]
-      }
-    },
-    {
-      "symbol": "BANCOINDIA.NS",
-      "passed": true,
-      "sector": "Diversified/Other",
-      "current_price": 698.25,
-      "sma_200": 622.7,
-      "fair_value_min": 709.35,
-      "fair_value_max": 906.4,
-      "fair_value_mid": 788.17,
-      "margin_of_safety_pct": 11.41,
-      "target_weight_pct": 5.0,
-      "tranche_plan": {
-        "tranche_1_initial": {
-          "pct": 40.0,
-          "price_target": 698.25,
-          "trigger": "Immediate on approval"
-        },
-        "tranche_2_pullback": {
-          "pct": 30.0,
-          "price_target": 663.34,
-          "trigger": "5% dip or 50-EMA test"
-        },
-        "tranche_3_deep_value": {
-          "pct": 30.0,
-          "price_target": 628.43,
-          "trigger": "10% dip or 200-SMA support"
-        }
-      },
-      "thesis_break_triggers": [
-        "Promoter share pledge exceeds 10% or rises > 5% in a single quarter.",
-        "Two consecutive quarters of negative earnings growth or EBITDA margin collapse > 300 bps.",
-        "ROE drops below 12% on trailing 12-month basis.",
-        "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
-      ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
-      "fundamentals": {
-        "symbol": "BANCOINDIA.NS",
-        "market_cap_cr": 10087.7049856,
-        "pe_ratio": 19.49,
-        "pb_ratio": 5.42,
-        "roe_pct": 29.8,
-        "debt_to_equity": 0.28,
-        "rev_growth_yoy_pct": 21.8,
-        "earnings_growth_yoy_pct": 19.1,
-        "source": "yfinance_info",
-        "as_of_date": "2026-11-18"
-      },
-      "rejection_reasons": [],
-      "unverified_badges": [],
-      "conviction_tier": "QUALITY_COMPOUNDER",
-      "gemini_audit": null,
-      "compounder_score": 85.5,
-      "compounder_grade": "GRADE A (Institutional Compounder)",
-      "compounder_breakdown": {
-        "symbol": "BANCOINDIA.NS",
-        "company_name": "Banco Products (India) Ltd",
-        "sector": "Diversified/Other",
-        "total_score": 85.5,
-        "max_possible_score": 100.0,
-        "score_percentage": 85.5,
-        "grade": "GRADE A (Institutional Compounder)",
-        "verdict": "APPROVED_COMPOUNDER",
-        "is_vetoed": false,
-        "veto_reason": null,
-        "categories": {
-          "financial_quality": {
-            "name": "Financial Quality",
-            "weight": 20.0,
-            "score": 18.5,
-            "max_score": 20.0,
-            "rating_pct": 92.5,
-            "notes": [
-              "Exceptional ROCE (30.9% >= 25%) indicates strong economic moat (+7.0/7)",
-              "Top-quartile ROE (30.2% >= 20%) (+6.0/6)",
-              "Moderate operating margin (19.0%) (+2.5/4)",
-              "Consistent 3-Year ROE track record (30.0% >= 15%) (+3.0/3)"
-            ]
-          },
-          "earnings_growth": {
-            "name": "Earnings Growth",
-            "weight": 15.0,
-            "score": 15.0,
-            "max_score": 15.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "High revenue CAGR (21.0% >= 15%) (+7.5/7.5)",
-              "Robust net profit CAGR (32.0% >= 15%) (+7.5/7.5)"
-            ]
-          },
-          "cash_flow": {
-            "name": "Cash Flow",
-            "weight": 15.0,
-            "score": 10.5,
-            "max_score": 15.0,
-            "rating_pct": 70.0,
-            "notes": [
-              "Moderate cash conversion: 5Y CFO/PAT is 53.5% (+3.5/8)",
-              "Sustained positive Free Cash Flow generation (Latest FCF: \u20b9267 Cr) (+7.0/7)"
-            ]
-          },
-          "valuation": {
-            "name": "Valuation",
-            "weight": 20.0,
-            "score": 18.5,
-            "max_score": 20.0,
-            "rating_pct": 92.5,
-            "notes": [
-              "Attractive valuation: PEG=0.61 or P/E (19.6x) at steep discount to Diversified/Other benchmark (20.0x) (+10.0/10)",
-              "Price to Book (5.4x) justified by return on capital (+5.0/5)",
-              "Modest Margin of Safety (+11.4%) (+3.5/5)"
-            ]
-          },
-          "balance_sheet": {
-            "name": "Balance Sheet",
-            "weight": 10.0,
-            "score": 8.5,
-            "max_score": 10.0,
-            "rating_pct": 85.0,
-            "notes": [
-              "Conservative industrial leverage (D/E: 0.28 <= 0.5) (+5.5/7)",
-              "Strong retained earnings buffer and solvency cushions (+3.0/3)"
-            ]
-          },
-          "technicals": {
-            "name": "Technicals",
-            "weight": 10.0,
-            "score": 6.5,
-            "max_score": 10.0,
-            "rating_pct": 65.0,
-            "notes": [
-              "Trading above 200-SMA structural baseline (+2.5/4)",
-              "Strong momentum: RSI (68.3) near upper threshold (+2.0/3)",
-              "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
-            ]
-          },
-          "market_conditions": {
-            "name": "Market Conditions",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Macro Regime is GREEN: Institutional equity tailwind (+3.0/3)",
-              "India VIX (14.5) reflects stable market regime (+2.0/2)"
-            ]
-          },
-          "governance": {
-            "name": "Governance",
-            "weight": 5.0,
-            "score": 3.0,
-            "max_score": 5.0,
-            "rating_pct": 60.0,
-            "notes": [
-              "Zero promoter share pledging (0.0%) (+3.0/3)",
-              "Low institutional participation (FII+DII: 4.2%) (+0/2)"
-            ]
-          }
-        },
-        "summary_verdict": "HIGH CONVICTION COMPOUNDER (85.5/100): Exceptional ROCE, cash conversion, and balance sheet strength.",
-        "key_strengths": [
-          "Financial Quality: Exceptional ROCE (30.9% >= 25%) indicates strong economic moat",
-          "Earnings Growth: High revenue CAGR (21.0% >= 15%)",
-          "Valuation: Attractive valuation: PEG=0.61 or P/E (19.6x) at steep discount to Diversified/Other benchmark (20.0x)",
-          "Balance Sheet: Conservative industrial leverage (D/E: 0.28 <= 0.5)"
-        ],
-        "key_risks": [
-          "Company might be capitalizing the interest cost"
-        ],
-        "forward_estimates": {
-          "symbol": "BANCOINDIA",
-          "trailing_pe": 19.29,
-          "forward_pe": 19.29,
-          "trailing_eps": 36.19,
-          "forward_eps": 36.19,
-          "peg_ratio": 1.2,
-          "target_median_price": 802.99,
-          "current_price": 698.25,
-          "analyst_upside_pct": 15.0,
-          "recommendation_key": "none",
-          "number_of_analyst_opinions": 0,
-          "forward_growth_pct": 0.0,
-          "is_value_trap": false,
-          "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
-          "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
-        },
-        "event_risk_level": "CLEAN",
-        "invalidation_triggers": [
-          "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 21.6%",
-          "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
-          "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
-          "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
-          "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
-        ]
-      }
-    },
-    {
-      "symbol": "TECHM.NS",
-      "passed": true,
-      "sector": "IT",
-      "current_price": 1777.5,
-      "sma_200": 1534.1,
-      "fair_value_min": 1694.65,
-      "fair_value_max": 2165.38,
-      "fair_value_mid": 1882.94,
-      "margin_of_safety_pct": 5.6,
-      "target_weight_pct": 5.0,
-      "tranche_plan": {
-        "tranche_1_initial": {
-          "pct": 40.0,
-          "price_target": 1777.5,
-          "trigger": "Immediate on approval"
-        },
-        "tranche_2_pullback": {
-          "pct": 30.0,
-          "price_target": 1688.62,
-          "trigger": "5% dip or 50-EMA test"
-        },
-        "tranche_3_deep_value": {
-          "pct": 30.0,
-          "price_target": 1599.75,
-          "trigger": "10% dip or 200-SMA support"
-        }
-      },
-      "thesis_break_triggers": [
-        "Promoter share pledge exceeds 10% or rises > 5% in a single quarter.",
-        "Two consecutive quarters of negative earnings growth or EBITDA margin collapse > 300 bps.",
-        "ROE drops below 12% on trailing 12-month basis.",
-        "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
-      ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
-      "fundamentals": {
-        "symbol": "TECHM.NS",
-        "market_cap_cr": 172712.132608,
-        "pe_ratio": 28.32,
-        "pb_ratio": 5.26,
-        "roe_pct": 19.19,
-        "debt_to_equity": 0.07,
-        "rev_growth_yoy_pct": 15.6,
-        "earnings_growth_yoy_pct": 32.5,
-        "source": "yfinance_info",
-        "as_of_date": "2026-11-17"
-      },
-      "rejection_reasons": [],
-      "unverified_badges": [],
-      "conviction_tier": "QUALITY_COMPOUNDER",
-      "gemini_audit": null,
-      "compounder_score": 68.5,
-      "compounder_grade": "GRADE B (Solid Quality)",
-      "compounder_breakdown": {
-        "symbol": "TECHM.NS",
-        "company_name": "Tech Mahindra Ltd",
-        "sector": "IT",
-        "total_score": 68.5,
-        "max_possible_score": 100.0,
-        "score_percentage": 68.5,
-        "grade": "GRADE B (Solid Quality)",
-        "verdict": "SELECTIVE_COMPOUNDER",
-        "is_vetoed": false,
-        "veto_reason": null,
-        "categories": {
-          "financial_quality": {
-            "name": "Financial Quality",
-            "weight": 20.0,
-            "score": 14.0,
-            "max_score": 20.0,
-            "rating_pct": 70.0,
-            "notes": [
-              "Solid ROCE (23.1% >= 18%) above cost of capital (+5.5/7)",
-              "Healthy ROE (17.5% >= 15%) (+4.5/6)",
-              "Moderate operating margin (17.0%) (+2.5/4)",
-              "Stable 3-Year ROE (14.0%) (+1.5/3)"
-            ]
-          },
-          "earnings_growth": {
-            "name": "Earnings Growth",
-            "weight": 15.0,
-            "score": 4.0,
-            "max_score": 15.0,
-            "rating_pct": 26.7,
-            "notes": [
-              "Moderate revenue CAGR (8.0%) (+3.5/7.5)",
-              "Stagnant/declining profit growth (2.0% < 6%) (+0.5/7.5)"
-            ]
-          },
-          "cash_flow": {
-            "name": "Cash Flow",
-            "weight": 15.0,
-            "score": 15.0,
-            "max_score": 15.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "High-integrity cash conversion: 5Y CFO/PAT is 133.4% (+8.0/8)",
-              "Sustained positive Free Cash Flow generation (Latest FCF: \u20b95,626 Cr) (+7.0/7)"
-            ]
-          },
-          "valuation": {
-            "name": "Valuation",
-            "weight": 20.0,
-            "score": 6.5,
-            "max_score": 20.0,
-            "rating_pct": 32.5,
-            "notes": [
-              "Expensive multiple: PEG=6.10, P/E 30.5x (+0/10)",
-              "Moderate Price to Book (5.9x) (+3.0/5)",
-              "Modest Margin of Safety (+5.6%) (+3.5/5)"
-            ]
-          },
-          "balance_sheet": {
-            "name": "Balance Sheet",
-            "weight": 10.0,
-            "score": 10.0,
-            "max_score": 10.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Virtually debt-free balance sheet (D/E: 0.07) (+7.0/7)",
-              "Strong retained earnings buffer and solvency cushions (+3.0/3)"
-            ]
-          },
-          "technicals": {
-            "name": "Technicals",
-            "weight": 10.0,
-            "score": 9.0,
-            "max_score": 10.0,
-            "rating_pct": 90.0,
-            "notes": [
-              "Bullish trend alignment: Price > 50-EMA > 200-SMA (+4.0/4)",
-              "Healthy momentum: RSI (56.6) in constructive accumulation zone (+3.0/3)",
-              "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
-            ]
-          },
-          "market_conditions": {
-            "name": "Market Conditions",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Macro Regime is GREEN: Institutional equity tailwind (+3.0/3)",
-              "India VIX (14.5) reflects stable market regime (+2.0/2)"
-            ]
-          },
-          "governance": {
-            "name": "Governance",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Zero promoter share pledging (0.0%) (+3.0/3)",
-              "Strong institutional ownership (FII+DII: 56.4%) (+2.0/2)"
-            ]
-          }
-        },
-        "summary_verdict": "APPROVED QUALITY EQUITY (68.5/100): Sound fundamentals with manageable valuation/momentum headwind.",
-        "key_strengths": [
-          "Cash Flow: High-integrity cash conversion: 5Y CFO/PAT is 133.4%",
-          "Balance Sheet: Virtually debt-free balance sheet (D/E: 0.07)",
-          "Technicals: Bullish trend alignment: Price > 50-EMA > 200-SMA",
-          "Market Conditions: Macro Regime is GREEN: Institutional equity tailwind"
-        ],
-        "key_risks": [
-          "Earnings Growth: Stagnant/declining profit growth (2.0% < 6%)",
-          "Valuation: Expensive multiple: PEG=6.10, P/E 30.5x",
-          "The company has delivered a poor sales growth of 8.46% over past five years.",
-          "Company has a low return on equity of 13.6% over last 3 years."
-        ],
-        "forward_estimates": {
-          "symbol": "TECHM",
-          "trailing_pe": 28.57,
-          "forward_pe": 19.91,
-          "trailing_eps": 62.22,
-          "forward_eps": 89.3,
-          "peg_ratio": 1.86,
-          "target_median_price": 1800.0,
-          "current_price": 1777.5,
-          "analyst_upside_pct": 1.27,
-          "recommendation_key": "buy",
-          "number_of_analyst_opinions": 39,
-          "forward_growth_pct": 43.52,
-          "is_value_trap": false,
-          "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
-          "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
-        },
-        "event_risk_level": "CLEAN",
-        "invalidation_triggers": [
-          "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 16.2%",
           "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
           "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
           "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
@@ -3060,27 +633,27 @@
       "symbol": "BAJAJ-AUTO.NS",
       "passed": true,
       "sector": "Auto",
-      "current_price": 10643.0,
-      "sma_200": 10387.32,
-      "fair_value_min": 10008.22,
-      "fair_value_max": 12788.28,
-      "fair_value_mid": 11120.24,
+      "current_price": 10485.0,
+      "sma_200": 10404.89,
+      "fair_value_min": 9859.64,
+      "fair_value_max": 12598.43,
+      "fair_value_mid": 10955.16,
       "margin_of_safety_pct": 4.29,
       "target_weight_pct": 5.0,
       "tranche_plan": {
         "tranche_1_initial": {
           "pct": 40.0,
-          "price_target": 10643.0,
+          "price_target": 10485.0,
           "trigger": "Immediate on approval"
         },
         "tranche_2_pullback": {
           "pct": 30.0,
-          "price_target": 10110.85,
+          "price_target": 9960.75,
           "trigger": "5% dip or 50-EMA test"
         },
         "tranche_3_deep_value": {
           "pct": 30.0,
-          "price_target": 9578.7,
+          "price_target": 9436.5,
           "trigger": "10% dip or 200-SMA support"
         }
       },
@@ -3090,8 +663,8 @@
         "ROE drops below 12% on trailing 12-month basis.",
         "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
       ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
+      "quarterly_review_date": "2027-02-26",
+      "tax_12m_flag_date": "2027-11-29",
       "fundamentals": {
         "symbol": "BAJAJ-AUTO.NS",
         "market_cap_cr": 295963.7479424,
@@ -3107,16 +680,26 @@
       "rejection_reasons": [],
       "unverified_badges": [],
       "conviction_tier": "THIN_DISCOUNT",
-      "gemini_audit": null,
-      "compounder_score": 77.0,
+      "gemini_audit": {
+        "verdict": "APPROVED_QUALITY",
+        "ai_conviction_pct": 65.0,
+        "is_cyclical": false,
+        "moat_assessment": "Moderate economic moat",
+        "multiple_sanity_verdict": "Checked against sector bounds",
+        "recommended_pe_cap": 22.0,
+        "bull_thesis": "Strong balance sheet with 35.56% ROE and +4.3% discount to fair worth.",
+        "bear_risk": "Slower earnings momentum.",
+        "summary": "Algorithmic institutional valuation fallback."
+      },
+      "compounder_score": 75.5,
       "compounder_grade": "GRADE B (Solid Quality)",
       "compounder_breakdown": {
         "symbol": "BAJAJ-AUTO.NS",
         "company_name": "Bajaj Auto Ltd",
         "sector": "Auto",
-        "total_score": 77.0,
+        "total_score": 75.5,
         "max_possible_score": 100.0,
-        "score_percentage": 77.0,
+        "score_percentage": 75.5,
         "grade": "GRADE B (Solid Quality)",
         "verdict": "SELECTIVE_COMPOUNDER",
         "is_vetoed": false,
@@ -3164,8 +747,8 @@
             "max_score": 20.0,
             "rating_pct": 65.0,
             "notes": [
-              "Attractive valuation: PEG=1.06 or P/E (22.3x) at steep discount to Auto benchmark (22.0x) (+10.0/10)",
-              "High Price to Book (8.0x) requires flawless execution (+1.0/5)",
+              "Attractive valuation: PEG=1.05 or P/E (22.0x) at steep discount to Auto benchmark (22.0x) (+10.0/10)",
+              "High Price to Book (7.9x) requires flawless execution (+1.0/5)",
               "Trading near intrinsic fair worth (+4.3%) (+2.0/5)"
             ]
           },
@@ -3183,12 +766,12 @@
           "technicals": {
             "name": "Technicals",
             "weight": 10.0,
-            "score": 7.5,
+            "score": 6.0,
             "max_score": 10.0,
-            "rating_pct": 75.0,
+            "rating_pct": 60.0,
             "notes": [
               "Trading above 200-SMA structural baseline (+2.5/4)",
-              "Healthy momentum: RSI (49.2) in constructive accumulation zone (+3.0/3)",
+              "Consolidating/oversold pullback: RSI (44.6) (+1.5/3)",
               "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
             ]
           },
@@ -3215,33 +798,33 @@
             ]
           }
         },
-        "summary_verdict": "APPROVED QUALITY EQUITY (77.0/100): Sound fundamentals with manageable valuation/momentum headwind.",
+        "summary_verdict": "APPROVED QUALITY EQUITY (75.5/100): Sound fundamentals with manageable valuation/momentum headwind.",
         "key_strengths": [
           "Financial Quality: Exceptional ROCE (28.2% >= 25%) indicates strong economic moat",
           "Earnings Growth: High revenue CAGR (20.0% >= 15%)",
-          "Technicals: Trading above 200-SMA structural baseline",
-          "Market Conditions: Macro Regime is GREEN: Institutional equity tailwind"
+          "Market Conditions: Macro Regime is GREEN: Institutional equity tailwind",
+          "Governance: Zero promoter share pledging (0.0%)"
         ],
         "key_risks": [
           "Cash Flow: Accrual Warning: 5Y CFO/PAT is 38.7% (<50%) indicates paper earnings",
-          "Stock is trading at 7.99 times its book value"
+          "Stock is trading at 7.87 times its book value"
         ],
         "forward_estimates": {
           "symbol": "BAJAJ-AUTO",
-          "trailing_pe": 22.7,
-          "forward_pe": 21.03,
-          "trailing_eps": 468.8,
-          "forward_eps": 506.01,
-          "peg_ratio": 1.31,
+          "trailing_pe": 22.37,
+          "forward_pe": 20.76,
+          "trailing_eps": 468.79,
+          "forward_eps": 505.15,
+          "peg_ratio": 1.43,
           "target_median_price": 11977.5,
-          "current_price": 10643.0,
-          "analyst_upside_pct": 12.54,
+          "current_price": 10485.0,
+          "analyst_upside_pct": 14.23,
           "recommendation_key": "buy",
           "number_of_analyst_opinions": 42,
-          "forward_growth_pct": 7.94,
+          "forward_growth_pct": 7.76,
           "is_value_trap": false,
           "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
+          "as_of_date": "2026-11-28",
           "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
         },
         "event_risk_level": "CLEAN",
@@ -3253,246 +836,14 @@
           "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
         ]
       }
-    },
-    {
-      "symbol": "BALUFORGE.NS",
-      "passed": true,
-      "sector": "Diversified/Other",
-      "current_price": 501.0,
-      "sma_200": 483.17,
-      "fair_value_min": 457.34,
-      "fair_value_max": 584.38,
-      "fair_value_mid": 508.16,
-      "margin_of_safety_pct": 1.41,
-      "target_weight_pct": 5.0,
-      "tranche_plan": {
-        "tranche_1_initial": {
-          "pct": 40.0,
-          "price_target": 501.0,
-          "trigger": "Immediate on approval"
-        },
-        "tranche_2_pullback": {
-          "pct": 30.0,
-          "price_target": 475.95,
-          "trigger": "5% dip or 50-EMA test"
-        },
-        "tranche_3_deep_value": {
-          "pct": 30.0,
-          "price_target": 450.9,
-          "trigger": "10% dip or 200-SMA support"
-        }
-      },
-      "thesis_break_triggers": [
-        "Promoter share pledge exceeds 10% or rises > 5% in a single quarter.",
-        "Two consecutive quarters of negative earnings growth or EBITDA margin collapse > 300 bps.",
-        "ROE drops below 12% on trailing 12-month basis.",
-        "Auditor resignation, regulatory investigation, or qualified audit report from SEBI/MCA."
-      ],
-      "quarterly_review_date": "2027-02-22",
-      "tax_12m_flag_date": "2027-11-25",
-      "fundamentals": {
-        "symbol": "BALUFORGE.NS",
-        "market_cap_cr": 6501.7499648,
-        "pe_ratio": 21.69,
-        "pb_ratio": 4.08,
-        "roe_pct": "UNKNOWN",
-        "debt_to_equity": 0.1,
-        "rev_growth_yoy_pct": 29.0,
-        "earnings_growth_yoy_pct": 88.0,
-        "source": "yfinance_info",
-        "as_of_date": "2026-11-18"
-      },
-      "rejection_reasons": [],
-      "unverified_badges": [
-        "\u26a0\ufe0f ROE Unverified"
-      ],
-      "conviction_tier": "THIN_DISCOUNT",
-      "gemini_audit": null,
-      "compounder_score": 74.0,
-      "compounder_grade": "GRADE B (Solid Quality)",
-      "compounder_breakdown": {
-        "symbol": "BALUFORGE.NS",
-        "company_name": "Balu Forge Industries Ltd",
-        "sector": "Diversified/Other",
-        "total_score": 74.0,
-        "max_possible_score": 100.0,
-        "score_percentage": 74.0,
-        "grade": "GRADE B (Solid Quality)",
-        "verdict": "SELECTIVE_COMPOUNDER",
-        "is_vetoed": false,
-        "veto_reason": null,
-        "categories": {
-          "financial_quality": {
-            "name": "Financial Quality",
-            "weight": 20.0,
-            "score": 17.0,
-            "max_score": 20.0,
-            "rating_pct": 85.0,
-            "notes": [
-              "Solid ROCE (22.7% >= 18%) above cost of capital (+5.5/7)",
-              "Healthy ROE (19.6% >= 15%) (+4.5/6)",
-              "High operating margin (27.0% >= 20%) (+4.0/4)",
-              "Consistent 3-Year ROE track record (22.0% >= 15%) (+3.0/3)"
-            ]
-          },
-          "earnings_growth": {
-            "name": "Earnings Growth",
-            "weight": 15.0,
-            "score": 15.0,
-            "max_score": 15.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "High revenue CAGR (51.0% >= 15%) (+7.5/7.5)",
-              "Robust net profit CAGR (102.0% >= 15%) (+7.5/7.5)"
-            ]
-          },
-          "cash_flow": {
-            "name": "Cash Flow",
-            "weight": 15.0,
-            "score": 0.0,
-            "max_score": 15.0,
-            "rating_pct": 0.0,
-            "notes": [
-              "Accrual Warning: 5Y CFO/PAT is 13.3% (<50%) indicates paper earnings (+0/8)",
-              "Negative Free Cash Flow (\u20b9-322 Cr) due to heavy capex/working capital (+0/7)"
-            ]
-          },
-          "valuation": {
-            "name": "Valuation",
-            "weight": 20.0,
-            "score": 15.0,
-            "max_score": 20.0,
-            "rating_pct": 75.0,
-            "notes": [
-              "Attractive valuation: PEG=0.21 or P/E (21.8x) at steep discount to Diversified/Other benchmark (20.0x) (+10.0/10)",
-              "Moderate Price to Book (3.5x) (+3.0/5)",
-              "Trading near intrinsic fair worth (+1.4%) (+2.0/5)"
-            ]
-          },
-          "balance_sheet": {
-            "name": "Balance Sheet",
-            "weight": 10.0,
-            "score": 10.0,
-            "max_score": 10.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Virtually debt-free balance sheet (D/E: 0.12) (+7.0/7)",
-              "Strong retained earnings buffer and solvency cushions (+3.0/3)"
-            ]
-          },
-          "technicals": {
-            "name": "Technicals",
-            "weight": 10.0,
-            "score": 9.0,
-            "max_score": 10.0,
-            "rating_pct": 90.0,
-            "notes": [
-              "Bullish trend alignment: Price > 50-EMA > 200-SMA (+4.0/4)",
-              "Healthy momentum: RSI (48.7) in constructive accumulation zone (+3.0/3)",
-              "Normal trading liquidity (Vol Ratio: 1.10x) (+2.0/3)"
-            ]
-          },
-          "market_conditions": {
-            "name": "Market Conditions",
-            "weight": 5.0,
-            "score": 5.0,
-            "max_score": 5.0,
-            "rating_pct": 100.0,
-            "notes": [
-              "Macro Regime is GREEN: Institutional equity tailwind (+3.0/3)",
-              "India VIX (14.5) reflects stable market regime (+2.0/2)"
-            ]
-          },
-          "governance": {
-            "name": "Governance",
-            "weight": 5.0,
-            "score": 3.0,
-            "max_score": 5.0,
-            "rating_pct": 60.0,
-            "notes": [
-              "Zero promoter share pledging (0.0%) (+3.0/3)",
-              "Low institutional participation (FII+DII: 6.0%) (+0/2)"
-            ]
-          }
-        },
-        "summary_verdict": "APPROVED QUALITY EQUITY (74.0/100): Sound fundamentals with manageable valuation/momentum headwind.",
-        "key_strengths": [
-          "Financial Quality: Solid ROCE (22.7% >= 18%) above cost of capital",
-          "Earnings Growth: High revenue CAGR (51.0% >= 15%)",
-          "Valuation: Attractive valuation: PEG=0.21 or P/E (21.8x) at steep discount to Diversified/Other benchmark (20.0x)",
-          "Balance Sheet: Virtually debt-free balance sheet (D/E: 0.12)"
-        ],
-        "key_risks": [
-          "Cash Flow: Accrual Warning: 5Y CFO/PAT is 13.3% (<50%) indicates paper earnings",
-          "Promoter holding has decreased over last 3 years: -3.48%"
-        ],
-        "forward_estimates": {
-          "symbol": "BALUFORGE",
-          "trailing_pe": 20.29,
-          "forward_pe": 20.29,
-          "trailing_eps": 24.69,
-          "forward_eps": 24.69,
-          "peg_ratio": 1.2,
-          "target_median_price": 576.15,
-          "current_price": 501.0,
-          "analyst_upside_pct": 15.0,
-          "recommendation_key": "none",
-          "number_of_analyst_opinions": 0,
-          "forward_growth_pct": 0.0,
-          "is_value_trap": false,
-          "value_trap_reason": "",
-          "as_of_date": "2026-11-25",
-          "data_source": "YAHOO_DALAL_STREET_CONSENSUS"
-        },
-        "event_risk_level": "CLEAN",
-        "invalidation_triggers": [
-          "Capital Efficiency Invalidation: Quarterly ROCE/ROE falls below 15.9%",
-          "Governance Invalidation: Promoter share pledging increases above 10.0% (current: 0.0%)",
-          "Cash Conversion Invalidation: Trailing 12M Operating Cash Flow (CFO) turns negative",
-          "Regulatory / Integrity Invalidation: Statutory auditor resigns, adverse opinion issued, or ED/SEBI raid",
-          "Structural Technical Invalidation: Weekly closing breaks below 200-SMA baseline on volume"
-        ]
-      }
     }
   ],
-  "screened_out_count": 737,
+  "screened_out_count": 26,
   "screened_out": [
-    {
-      "symbol": "ICICIBANK.NS",
-      "passed": true,
-      "margin_of_safety_pct": 0.0,
-      "reasons": [
-        "Trading above fair value (No margin of safety)"
-      ]
-    },
     {
       "symbol": "CHOLAFIN.NS",
       "passed": true,
-      "margin_of_safety_pct": 0.0,
-      "reasons": [
-        "Trading above fair value (No margin of safety)"
-      ]
-    },
-    {
-      "symbol": "TCS.NS",
-      "passed": true,
-      "margin_of_safety_pct": 0.0,
-      "reasons": [
-        "Trading above fair value (No margin of safety)"
-      ]
-    },
-    {
-      "symbol": "BAJAJ-AUTO.NS",
-      "passed": true,
-      "margin_of_safety_pct": 0.0,
-      "reasons": [
-        "Trading above fair value (No margin of safety)"
-      ]
-    },
-    {
-      "symbol": "JSWSTEEL.NS",
-      "passed": true,
-      "margin_of_safety_pct": 0.0,
+      "margin_of_safety_pct": -7.58,
       "reasons": [
         "Trading above fair value (No margin of safety)"
       ]
@@ -3500,7 +851,7 @@
     {
       "symbol": "ITC.NS",
       "passed": false,
-      "margin_of_safety_pct": 0.0,
+      "margin_of_safety_pct": -21.63,
       "reasons": [
         "YoY Revenue Growth 3.9% below 10.0%.",
         "YoY Earnings Growth -18.8% below 12.0%."
@@ -3509,7 +860,7 @@
     {
       "symbol": "RELIANCE.NS",
       "passed": false,
-      "margin_of_safety_pct": 0.0,
+      "margin_of_safety_pct": -60.93,
       "reasons": [
         "ROE 8.8% below institutional minimum of 15.0%."
       ]
@@ -3517,7 +868,7 @@
     {
       "symbol": "SUNPHARMA.NS",
       "passed": false,
-      "margin_of_safety_pct": 0.0,
+      "margin_of_safety_pct": -155.75,
       "reasons": [
         "ROE 13.1% below institutional minimum of 15.0%.",
         "P/E ratio 40.9 exceeds hard cap of 35.0.",
@@ -3527,7 +878,7 @@
     {
       "symbol": "LT.NS",
       "passed": false,
-      "margin_of_safety_pct": 0.0,
+      "margin_of_safety_pct": -45.5,
       "reasons": [
         "Debt-to-Equity 1.05 exceeds conservative ceiling 0.8."
       ]
@@ -3535,7 +886,7 @@
     {
       "symbol": "BSE.NS",
       "passed": false,
-      "margin_of_safety_pct": 0.0,
+      "margin_of_safety_pct": -115.25,
       "reasons": [
         "P/E ratio 51.7 exceeds hard cap of 35.0."
       ]
@@ -3543,7 +894,7 @@
     {
       "symbol": "HDFCBANK.NS",
       "passed": false,
-      "margin_of_safety_pct": 0.0,
+      "margin_of_safety_pct": 25.79,
       "reasons": [
         "ROE 11.0% below institutional minimum of 15.0%."
       ]
@@ -3551,7 +902,7 @@
     {
       "symbol": "BAJFINANCE.NS",
       "passed": true,
-      "margin_of_safety_pct": 0.0,
+      "margin_of_safety_pct": -34.29,
       "reasons": [
         "Trading above fair value (No margin of safety)"
       ]
@@ -3561,7 +912,7 @@
       "passed": false,
       "margin_of_safety_pct": 0.0,
       "reasons": [
-        "YoY Revenue Growth 1.4% below 10.0%."
+        "Price \u20b91151.30 is below 200-day SMA \u20b91169.82 (downtrend)"
       ]
     },
     {
@@ -3569,7 +920,7 @@
       "passed": false,
       "margin_of_safety_pct": 0.0,
       "reasons": [
-        "Debt-to-Equity 1.33 exceeds conservative ceiling 0.8."
+        "Price \u20b9283.80 is below 200-day SMA \u20b93180.91 (downtrend)"
       ]
     },
     {
@@ -3577,17 +928,15 @@
       "passed": false,
       "margin_of_safety_pct": 0.0,
       "reasons": [
-        "ROE 11.7% below institutional minimum of 15.0%.",
-        "Debt-to-Equity 0.97 exceeds conservative ceiling 0.8.",
-        "Compounder Score 56.0/100 below 60.0 hurdle (GRADE C (Mediocre / Cyclical))."
+        "Price \u20b9163.94 is below 200-day SMA \u20b9192.88 (downtrend)"
       ]
     },
     {
       "symbol": "HINDUNILVR.NS",
       "passed": false,
-      "margin_of_safety_pct": 0.0,
+      "margin_of_safety_pct": -193.81,
       "reasons": [
-        "P/E ratio 47.3 exceeds hard cap of 35.0.",
+        "P/E ratio 47.0 exceeds hard cap of 35.0.",
         "YoY Earnings Growth 3.9% below 12.0%."
       ]
     },
@@ -3596,13 +945,13 @@
       "passed": false,
       "margin_of_safety_pct": 0.0,
       "reasons": [
-        "ROE 12.1% below institutional minimum of 15.0%."
+        "Price \u20b9224.31 is below 200-day SMA \u20b9253.47 (downtrend)"
       ]
     },
     {
       "symbol": "CIPLA.NS",
       "passed": false,
-      "margin_of_safety_pct": 0.0,
+      "margin_of_safety_pct": -142.06,
       "reasons": [
         "ROE 8.3% below institutional minimum of 15.0%.",
         "P/E ratio 38.7 exceeds hard cap of 35.0.",
@@ -3615,16 +964,50 @@
       "passed": false,
       "margin_of_safety_pct": 0.0,
       "reasons": [
-        "P/E ratio 83.7 exceeds hard cap of 35.0.",
-        "Compounder Score 56.0/100 below 60.0 hurdle (GRADE C (Mediocre / Cyclical))."
+        "Price \u20b93595.00 is below 200-day SMA \u20b93597.08 (downtrend)"
       ]
     },
     {
       "symbol": "MCX.NS",
       "passed": false,
-      "margin_of_safety_pct": 0.0,
+      "margin_of_safety_pct": -166.33,
       "reasons": [
         "P/E ratio 63.9 exceeds hard cap of 35.0."
+      ]
+    },
+    {
+      "symbol": "SBIN.NS",
+      "passed": false,
+      "margin_of_safety_pct": 51.75,
+      "reasons": [
+        "ROE 14.7% below institutional minimum of 15.0%.",
+        "YoY Revenue Growth 7.8% below 10.0%."
+      ]
+    },
+    {
+      "symbol": "MUTHOOTFIN.NS",
+      "passed": false,
+      "margin_of_safety_pct": 0.0,
+      "reasons": [
+        "Price \u20b92609.50 is below 200-day SMA \u20b93087.96 (downtrend)"
+      ]
+    },
+    {
+      "symbol": "HCLTECH.NS",
+      "passed": false,
+      "margin_of_safety_pct": -25.38,
+      "reasons": [
+        "YoY Revenue Growth 2.2% below 10.0%.",
+        "YoY Earnings Growth 10.8% below 12.0%."
+      ]
+    },
+    {
+      "symbol": "MARUTI.NS",
+      "passed": false,
+      "margin_of_safety_pct": -129.79,
+      "reasons": [
+        "ROE 12.9% below institutional minimum of 15.0%.",
+        "YoY Earnings Growth -26.4% below 12.0%."
       ]
     }
   ],
