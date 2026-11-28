@@ -19,7 +19,12 @@ import httpx
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 from backend.core.config import settings
-from backend.data.holiday_calendar import is_trading_day, get_ist_now
+from backend.data.holiday_calendar import (
+    is_trading_day,
+    get_ist_now,
+    get_previous_trading_day,
+    get_next_trading_day,
+)
 from backend.core.pipeline import (
     run_pre_market_pipeline,
     run_open_check_pipeline,
@@ -83,10 +88,27 @@ def main():
     today = now_ist.date()
     logger.info(f"AURA Automation Started. Mode: '{args.mode}', IST Time: {now_ist.strftime('%Y-%m-%d %H:%M:%S IST')}")
 
+    # Trading day check with delayed-runner tolerance:
+    # 1. EOD Master (scheduled for 03:15 PM IST): If GitHub runner was queued and starts post-midnight (00:00 - 08:00 AM IST),
+    #    the trading session being recorded is the session that just closed (previous trading day).
+    # 2. Premarket (scheduled for 02:00 AM IST): If runner triggers in late evening (>= 18:00 IST),
+    #    the target trading session is the next upcoming trading day.
+    target_date = today
+    if args.mode == "eod_master":
+        if not is_trading_day(today) and now_ist.hour < 8:
+            prev_trade_day = get_previous_trading_day(today)
+            logger.info(f"EOD Master triggered post-midnight ({now_ist.strftime('%H:%M IST')}). Resolving target session to previous trading day: {prev_trade_day}.")
+            target_date = prev_trade_day
+    elif args.mode == "premarket":
+        if not is_trading_day(today) and now_ist.hour >= 18:
+            next_trade_day = get_next_trading_day(today)
+            logger.info(f"Premarket triggered in late evening ({now_ist.strftime('%H:%M IST')}). Resolving target session to next trading day: {next_trade_day}.")
+            target_date = next_trade_day
+
     # Trading day check (Retrain is allowed on Saturday)
     if args.mode != "retrain" and not args.force:
-        if not is_trading_day(today):
-            logger.info(f"Today ({today}) is not an active NSE trading day (Weekend/Holiday). Exiting cleanly.")
+        if not is_trading_day(target_date):
+            logger.info(f"Target date ({target_date}) is not an active NSE trading day (Weekend/Holiday). Exiting cleanly.")
             sys.exit(0)
 
     heartbeat_url = os.environ.get("HEALTHCHECKS_IO_URL") or getattr(settings, "HEALTHCHECKS_IO_URL", "")

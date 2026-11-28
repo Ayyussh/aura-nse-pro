@@ -118,3 +118,20 @@ def test_send_telegram_alert_broadcast(monkeypatch):
         assert success is True
         assert "1001" in sent_to
         assert "1002" in sent_to
+
+
+def test_chunk_telegram_message():
+    from backend.core.pipeline import _chunk_telegram_message
+
+    short_msg = "Short alert message"
+    chunks = _chunk_telegram_message(short_msg, max_chars=100)
+    assert len(chunks) == 1
+    assert chunks[0] == short_msg
+
+    long_msg = "\n".join([f"Line {i}: Stock data and analysis" for i in range(50)])
+    chunks = _chunk_telegram_message(long_msg, max_chars=300)
+    assert len(chunks) > 1
+    assert "Part 1/" in chunks[0]
+    assert "Continued in Part 2/" in chunks[0]
+    for c in chunks:
+        assert len(c) <= 500  # Within boundary with headers

@@ -1,26 +1,26 @@
 {
-  "date": "26-Nov-2026",
+  "date": "27-Nov-2026",
   "fii": {
-    "gross_buy_cr": 17879.74,
-    "gross_sell_cr": 12036.41,
-    "net_cr": 5843.33,
+    "gross_buy_cr": 14259.45,
+    "gross_sell_cr": 12625.12,
+    "net_cr": 1634.33,
     "action": "NET_BUYER"
   },
   "dii": {
-    "gross_buy_cr": 24352.87,
-    "gross_sell_cr": 18722.15,
-    "net_cr": 5630.72,
-    "action": "NET_BUYER"
+    "gross_buy_cr": 17263.65,
+    "gross_sell_cr": 17820.07,
+    "net_cr": -556.42,
+    "action": "NET_SELLER"
   },
-  "combined_net_cr": 11474.05,
-  "institutional_sentiment": "STRONG_BULLISH",
-  "bias_narrative": "Aggressive institutional accumulation across Indian equities.",
+  "combined_net_cr": 1077.91,
+  "institutional_sentiment": "MILD_BULLISH",
+  "bias_narrative": "Net positive institutional inflows supporting benchmark support.",
   "derivatives": {
     "fii_index_long_ratio_pct": 48.5,
     "fii_options_sentiment": "BULLISH",
     "market_pcr": 1.08
   },
-  "timestamp": "2026-11-27 08:32:27 IST",
+  "timestamp": "2026-11-28 21:42:24 IST",
   "source": "NSE_OFFICIAL",
-  "snapshot_updated_at": "2026-11-27 08:32:27 IST"
+  "snapshot_updated_at": "2026-11-28 21:43:26 IST"
 }

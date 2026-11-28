@@ -3,96 +3,96 @@
   "is_shadow_mode": false,
   "sizing_multiplier": 1.0,
   "description": "Favorable / Bullish: NIFTY trading above key short-term EMAs and India VIX remains subdued (<= 18).",
-  "nifty_close": 25884.5,
-  "nifty_20_ema": 24862.96,
-  "nifty_50_ema": 24147.86,
-  "nifty_200_sma": 24003.92,
+  "nifty_close": 25607.2,
+  "nifty_20_ema": 24933.84,
+  "nifty_50_ema": 24205.09,
+  "nifty_200_sma": 24003.32,
   "nifty_above_20ema": true,
   "nifty_above_50ema": true,
   "nifty_above_200sma": true,
-  "india_vix": 16.84,
-  "vix_5d_change": 1.27,
+  "india_vix": 16.55,
+  "vix_5d_change": 0.44,
   "top_leading_sectors": [
     "Banking"
   ],
   "sector_rankings": [
     {
       "sector": "Banking",
-      "monthly_return_pct": 17.71,
-      "relative_strength": 3.93,
+      "monthly_return_pct": 16.17,
+      "relative_strength": 3.35,
       "is_outperforming": true
     },
     {
       "sector": "Auto",
-      "monthly_return_pct": 12.95,
-      "relative_strength": -0.83,
+      "monthly_return_pct": 9.7,
+      "relative_strength": -3.12,
       "is_outperforming": false
     },
     {
       "sector": "Pharma",
-      "monthly_return_pct": 10.75,
-      "relative_strength": -3.03,
+      "monthly_return_pct": 9.16,
+      "relative_strength": -3.65,
       "is_outperforming": false
     },
     {
       "sector": "Energy",
-      "monthly_return_pct": 4.59,
-      "relative_strength": -9.19,
+      "monthly_return_pct": 5.69,
+      "relative_strength": -7.12,
       "is_outperforming": false
     },
     {
       "sector": "IT",
-      "monthly_return_pct": 3.72,
-      "relative_strength": -10.06,
+      "monthly_return_pct": 3.82,
+      "relative_strength": -8.99,
       "is_outperforming": false
     },
     {
       "sector": "Metals",
-      "monthly_return_pct": -0.79,
-      "relative_strength": -14.57,
+      "monthly_return_pct": 0.92,
+      "relative_strength": -11.89,
       "is_outperforming": false
     }
   ],
   "macro_pressure_index": 35.0,
   "macro_regime_impact": "GOLDILOCKS",
   "macro_factors": {
-    "as_of_date": "2026-11-27",
+    "as_of_date": "2026-11-20",
     "macro_pressure_index": 35.0,
     "regime_impact": "GOLDILOCKS",
     "brent_crude": {
       "symbol": "BZ=F",
       "name": "Brent Crude Oil ($/bbl)",
-      "current_value": 92.05,
-      "change_5d_pct": 0.08,
-      "change_20d_pct": -20.52,
+      "current_value": 89.3,
+      "change_5d_pct": -6.82,
+      "change_20d_pct": -17.92,
       "interpretation": "Stable / Benign"
     },
     "us_10y_yield": {
       "symbol": "^TNX",
       "name": "US 10-Year Treasury Yield (%)",
-      "current_value": 4.85,
-      "change_5d_pct": -4.3,
-      "change_20d_pct": -6.45,
+      "current_value": 5.05,
+      "change_5d_pct": -1.0,
+      "change_20d_pct": -1.5,
       "interpretation": "Yields controlled"
     },
     "usdinr": {
       "symbol": "USDINR=X",
       "name": "USD / INR Exchange Rate",
-      "current_value": 92.24,
-      "change_5d_pct": -1.31,
-      "change_20d_pct": -3.1,
+      "current_value": 92.69,
+      "change_5d_pct": -1.43,
+      "change_20d_pct": -2.43,
       "interpretation": "Rupee orderly"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "name": "US Dollar Index (DXY)",
-      "current_value": 103.65,
-      "change_5d_pct": -0.24,
-      "change_20d_pct": 1.65,
+      "current_value": 103.82,
+      "change_5d_pct": 0.4,
+      "change_20d_pct": 2.06,
       "interpretation": "Dollar neutral"
     },
     "tailwinds": [
-      "US 10Y Yield declined -4.3% (liquidity tailwind)",
+      "Brent Crude softened -6.8% in 5 days (positive for Indian margins)",
       "Rupee appreciation indicates positive capital inflow"
     ],
     "headwinds": [
@@ -110,9 +110,9 @@
     "total_call_oi": 15000000,
     "total_put_oi": 15300000,
     "sentiment": "NEUTRAL",
-    "as_of_timestamp": "2026-11-27T02:59:19.698456",
+    "as_of_timestamp": "2026-11-28T21:42:23.596276",
     "data_source": "BENCHMARK_DERIVATIVES_BASELINE"
   },
-  "evaluated_at": "2026-11-27T03:02:27.273163",
-  "snapshot_generated_at": "2026-11-27T08:32:27.261309+05:30"
+  "evaluated_at": "2026-11-28T16:13:26.295748",
+  "snapshot_generated_at": "2026-11-28T21:43:26.273066+05:30"
 }

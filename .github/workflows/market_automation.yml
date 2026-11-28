@@ -39,6 +39,8 @@ jobs:
   run-aura-automation:
     name: "AURA Autonomous Market Routine"
     runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.select-mode.outputs.mode }}
 
     env:
       GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
@@ -183,7 +185,21 @@ jobs:
         with:
           path: frontend/dist
 
+  deploy-pages:
+    name: "Deploy Frontend to GitHub Pages"
+    needs: run-aura-automation
+    if: needs.run-aura-automation.outputs.mode == 'eod_master' && success()
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: 'pages'
+      cancel-in-progress: false
+    steps:
       - name: "Deploy to GitHub Pages"
-        if: steps.select-mode.outputs.mode == 'eod_master'
         id: deployment
         uses: actions/deploy-pages@v4

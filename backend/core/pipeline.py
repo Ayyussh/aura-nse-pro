@@ -72,12 +72,49 @@ def log_alert_to_audit(message: str, channel: str = "TELEGRAM") -> None:
         logger.warning(f"Could not persist alert to SystemAuditLog: {e}")
 
 
+def _chunk_telegram_message(message: str, max_chars: int = 3800) -> list[str]:
+    """Split long messages into chunks safely under Telegram's 4096 character limit."""
+    if len(message) <= max_chars:
+        return [message]
+
+    chunks: list[str] = []
+    current_chunk: list[str] = []
+    current_len = 0
+    lines = message.split("\n")
+
+    for line in lines:
+        line_len = len(line) + 1  # include newline
+        if current_len + line_len > max_chars and current_chunk:
+            chunks.append("\n".join(current_chunk))
+            current_chunk = [line]
+            current_len = line_len
+        else:
+            current_chunk.append(line)
+            current_len += line_len
+
+    if current_chunk:
+        chunks.append("\n".join(current_chunk))
+
+    # If multiple chunks, add friendly part indicators
+    if len(chunks) > 1:
+        total = len(chunks)
+        numbered_chunks: list[str] = []
+        for idx, ch in enumerate(chunks, 1):
+            header = f"📄 *[Part {idx}/{total}]*\n\n"
+            footer = f"\n\n_(Continued in Part {idx+1}/{total}...)_" if idx < total else ""
+            numbered_chunks.append(f"{header}{ch}{footer}")
+        return numbered_chunks
+
+    return chunks
+
+
 def send_telegram_alert(message: str) -> bool:
     """Send alert to all registered Telegram devices/subscribers with Markdown and plain-text fallback.
 
     Dynamically queries Telegram getUpdates to auto-discover any new device that added or
-    started the bot (/start), supports channels (-100...) and group chats, and persists
-    active subscribers to `data/telegram_subscribers.json`.
+    started the bot (/start), supports channels (-100...) and group chats, chunks long
+    messages to obey Telegram's 4096 character limit, and persists active subscribers to
+    `data/telegram_subscribers.json`.
     """
     # Always log to internal audit feed so it appears on frontend
     log_alert_to_audit(message)
@@ -102,43 +139,52 @@ def send_telegram_alert(message: str) -> bool:
     url = f"https://api.telegram.org/bot{token}/sendMessage"
     any_success = False
 
-    with httpx.Client(timeout=10.0) as client:
+    chunks = _chunk_telegram_message(message)
+
+    with httpx.Client(timeout=15.0) as client:
         for cid in chat_ids:
-            payload = {
-                "chat_id": cid,
-                "text": message,
-                "parse_mode": "Markdown",
-            }
-            try:
-                resp = client.post(url, json=payload)
-                if resp.status_code == 200:
-                    logger.info(f"Telegram alert successfully sent to {cid}.")
-                    any_success = True
-                    continue
-
-                # Auto-cleanup if bot was blocked or chat deleted
-                if resp.status_code == 403 or (resp.status_code == 400 and "chat not found" in resp.text.lower()):
-                    logger.info(f"Subscriber {cid} blocked bot or chat deleted. Cleaning up registry.")
-                    try:
-                        remove_subscriber(cid)
-                    except Exception:
-                        pass
-                    continue
-
-                # If Markdown parsing failed, fallback to plain text
-                logger.warning(f"Telegram Markdown send returned HTTP {resp.status_code} for {cid}: {resp.text}. Retrying plain-text fallback...")
-                plain_payload = {
+            subscriber_all_parts_ok = True
+            for chunk in chunks:
+                payload = {
                     "chat_id": cid,
-                    "text": message.replace("*", "").replace("_", "").replace("`", ""),
+                    "text": chunk,
+                    "parse_mode": "Markdown",
                 }
-                resp_plain = client.post(url, json=plain_payload)
-                if resp_plain.status_code == 200:
-                    logger.info(f"Telegram plain-text alert successfully sent to {cid}.")
-                    any_success = True
-                else:
-                    logger.error(f"Telegram alert delivery failed for {cid} (HTTP {resp_plain.status_code}): {resp_plain.text}")
-            except Exception as e:
-                logger.error(f"Could not send Telegram alert to {cid} due to connection error: {e}")
+                try:
+                    resp = client.post(url, json=payload)
+                    if resp.status_code == 200:
+                        continue
+
+                    # Auto-cleanup if bot was blocked or chat deleted
+                    if resp.status_code == 403 or (resp.status_code == 400 and "chat not found" in resp.text.lower()):
+                        logger.info(f"Subscriber {cid} blocked bot or chat deleted. Cleaning up registry.")
+                        try:
+                            remove_subscriber(cid)
+                        except Exception:
+                            pass
+                        subscriber_all_parts_ok = False
+                        break
+
+                    # If Markdown parsing failed or entity error, fallback to sanitized plain text
+                    logger.warning(f"Telegram Markdown send returned HTTP {resp.status_code} for {cid}: {resp.text}. Retrying plain-text fallback...")
+                    clean_text = chunk.replace("*", "").replace("_", "").replace("`", "")
+                    plain_payload = {
+                        "chat_id": cid,
+                        "text": clean_text,
+                    }
+                    resp_plain = client.post(url, json=plain_payload)
+                    if resp_plain.status_code == 200:
+                        logger.info(f"Telegram plain-text alert successfully sent to {cid}.")
+                    else:
+                        logger.error(f"Telegram alert delivery failed for {cid} (HTTP {resp_plain.status_code}): {resp_plain.text}")
+                        subscriber_all_parts_ok = False
+                except Exception as e:
+                    logger.error(f"Could not send Telegram alert to {cid} due to connection error: {e}")
+                    subscriber_all_parts_ok = False
+
+            if subscriber_all_parts_ok:
+                logger.info(f"Telegram alert ({len(chunks)} part{'s' if len(chunks) > 1 else ''}) successfully sent to {cid}.")
+                any_success = True
 
     return any_success
 
