@@ -1,7 +1,7 @@
 {
-  "status": "PRE_MARKET_AWAITING",
+  "status": "MARKET_OPEN",
   "is_trading_day": true,
-  "current_time_ist": "04:42:47",
+  "current_time_ist": "14:59:45",
   "next_trading_day": "2026-12-01",
-  "snapshot_generated_at": "2026-12-01T04:42:47.152035+05:30"
+  "snapshot_generated_at": "2026-12-01T14:59:45.002251+05:30"
 }
