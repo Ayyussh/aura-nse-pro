@@ -5,33 +5,33 @@
   "brent_crude": {
     "symbol": "BZ=F",
     "name": "Brent Crude Oil ($/bbl)",
-    "current_value": 92.88,
-    "change_5d_pct": 1.62,
-    "change_20d_pct": -11.35,
+    "current_value": 92.87,
+    "change_5d_pct": 1.61,
+    "change_20d_pct": -11.36,
     "interpretation": "Stable / Benign"
   },
   "us_10y_yield": {
     "symbol": "^TNX",
     "name": "US 10-Year Treasury Yield (%)",
-    "current_value": 5.05,
-    "change_5d_pct": 2.77,
-    "change_20d_pct": 4.15,
-    "interpretation": "Yields controlled"
+    "current_value": 5.07,
+    "change_5d_pct": 3.34,
+    "change_20d_pct": 5.02,
+    "interpretation": "Rising yields trigger emerging market FII outflows"
   },
   "usdinr": {
     "symbol": "USDINR=X",
     "name": "USD / INR Exchange Rate",
-    "current_value": 93.08,
-    "change_5d_pct": 0.3,
-    "change_20d_pct": -1.92,
+    "current_value": 92.97,
+    "change_5d_pct": 0.18,
+    "change_20d_pct": -2.04,
     "interpretation": "Rupee orderly"
   },
   "dxy": {
     "symbol": "DX-Y.NYB",
     "name": "US Dollar Index (DXY)",
-    "current_value": 104.62,
-    "change_5d_pct": 0.78,
-    "change_20d_pct": 2.82,
+    "current_value": 104.78,
+    "change_5d_pct": 0.94,
+    "change_20d_pct": 2.98,
     "interpretation": "Dollar neutral"
   },
   "tailwinds": [
