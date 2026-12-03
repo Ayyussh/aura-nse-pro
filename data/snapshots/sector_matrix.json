@@ -2,36 +2,19 @@
   "benchmark": {
     "ticker": "^NSEI",
     "name": "NIFTY 50",
-    "close": 25670.0,
-    "change_1d_pct": -0.86,
-    "change_1m_pct": 9.51
+    "close": 25648.5,
+    "change_1d_pct": -0.08,
+    "change_1m_pct": 7.72
   },
   "sectors_count": 10,
   "sectors": [
     {
-      "sector": "Realty",
-      "ticker": "^CNXREALTY",
-      "current_price": 958.7,
-      "change_1d_pct": -1.02,
-      "change_1m_pct": 16.59,
-      "relative_strength": 7.08,
-      "status": "LEADING",
-      "status_desc": "Outperforming NIFTY with strong institutional accumulation.",
-      "constituents": [
-        "DLF.NS",
-        "GODREJPROP.NS",
-        "LODHA.NS",
-        "OBEROIRLTY.NS"
-      ],
-      "constituent_count": 4
-    },
-    {
       "sector": "Banking",
       "ticker": "^NSEBANK",
-      "current_price": 63785.55,
-      "change_1d_pct": -0.6,
-      "change_1m_pct": 15.97,
-      "relative_strength": 6.46,
+      "current_price": 63275.7,
+      "change_1d_pct": -0.8,
+      "change_1m_pct": 13.93,
+      "relative_strength": 6.21,
       "status": "LEADING",
       "status_desc": "Outperforming NIFTY with strong institutional accumulation.",
       "constituents": [
@@ -45,31 +28,48 @@
       "constituent_count": 24
     },
     {
-      "sector": "FMCG",
-      "ticker": "^CNXFMCG",
-      "current_price": 48906.65,
-      "change_1d_pct": -1.45,
-      "change_1m_pct": 11.22,
-      "relative_strength": 1.71,
+      "sector": "Realty",
+      "ticker": "^CNXREALTY",
+      "current_price": 953.85,
+      "change_1d_pct": -0.51,
+      "change_1m_pct": 13.36,
+      "relative_strength": 5.64,
       "status": "LEADING",
       "status_desc": "Outperforming NIFTY with strong institutional accumulation.",
       "constituents": [
-        "HINDUNILVR.NS",
-        "ITC.NS",
-        "NESTLEIND.NS",
-        "BRITANNIA.NS",
-        "TATACONSUM.NS",
-        "DABUR.NS"
+        "DLF.NS",
+        "GODREJPROP.NS",
+        "LODHA.NS",
+        "OBEROIRLTY.NS"
       ],
-      "constituent_count": 22
+      "constituent_count": 4
+    },
+    {
+      "sector": "Pharma",
+      "ticker": "^CNXPHARMA",
+      "current_price": 29890.8,
+      "change_1d_pct": 0.94,
+      "change_1m_pct": 9.82,
+      "relative_strength": 2.1,
+      "status": "LEADING",
+      "status_desc": "Outperforming NIFTY with strong institutional accumulation.",
+      "constituents": [
+        "SUNPHARMA.NS",
+        "DRREDDY.NS",
+        "CIPLA.NS",
+        "DIVISLAB.NS",
+        "LUPIN.NS",
+        "TORNTPHARM.NS"
+      ],
+      "constituent_count": 9
     },
     {
       "sector": "Auto",
       "ticker": "^CNXAUTO",
-      "current_price": 28199.4,
-      "change_1d_pct": 0.08,
-      "change_1m_pct": 9.47,
-      "relative_strength": -0.04,
+      "current_price": 28128.9,
+      "change_1d_pct": -0.25,
+      "change_1m_pct": 7.35,
+      "relative_strength": -0.37,
       "status": "WEAKENING",
       "status_desc": "Mild underperformance; momentum slowing.",
       "constituents": [
@@ -83,43 +83,31 @@
       "constituent_count": 9
     },
     {
-      "sector": "Pharma",
-      "ticker": "^CNXPHARMA",
-      "current_price": 29612.6,
-      "change_1d_pct": 0.03,
-      "change_1m_pct": 9.25,
-      "relative_strength": -0.26,
+      "sector": "FMCG",
+      "ticker": "^CNXFMCG",
+      "current_price": 48801.15,
+      "change_1d_pct": -0.22,
+      "change_1m_pct": 7.07,
+      "relative_strength": -0.65,
       "status": "WEAKENING",
       "status_desc": "Mild underperformance; momentum slowing.",
       "constituents": [
-        "SUNPHARMA.NS",
-        "DRREDDY.NS",
-        "CIPLA.NS",
-        "DIVISLAB.NS",
-        "LUPIN.NS",
-        "TORNTPHARM.NS"
+        "HINDUNILVR.NS",
+        "ITC.NS",
+        "NESTLEIND.NS",
+        "BRITANNIA.NS",
+        "TATACONSUM.NS",
+        "DABUR.NS"
       ],
-      "constituent_count": 9
-    },
-    {
-      "sector": "Infra",
-      "ticker": "^CNXINFRA",
-      "current_price": 9448.7,
-      "change_1d_pct": -1.2,
-      "change_1m_pct": 3.55,
-      "relative_strength": -5.96,
-      "status": "LAGGING",
-      "status_desc": "Severe underperformance vs benchmark; avoid aggressive longs.",
-      "constituents": [],
-      "constituent_count": 0
+      "constituent_count": 22
     },
     {
       "sector": "PSE & Defense",
       "ticker": "^CNXPSE",
-      "current_price": 9570.9,
-      "change_1d_pct": -1.08,
-      "change_1m_pct": 3.04,
-      "relative_strength": -6.47,
+      "current_price": 9597.1,
+      "change_1d_pct": 0.27,
+      "change_1m_pct": 3.2,
+      "relative_strength": -4.52,
       "status": "LAGGING",
       "status_desc": "Severe underperformance vs benchmark; avoid aggressive longs.",
       "constituents": [],
@@ -128,10 +116,10 @@
     {
       "sector": "Energy",
       "ticker": "^CNXENERGY",
-      "current_price": 37134.65,
-      "change_1d_pct": -0.86,
-      "change_1m_pct": 2.22,
-      "relative_strength": -7.29,
+      "current_price": 37256.95,
+      "change_1d_pct": 0.33,
+      "change_1m_pct": 2.66,
+      "relative_strength": -5.06,
       "status": "LAGGING",
       "status_desc": "Severe underperformance vs benchmark; avoid aggressive longs.",
       "constituents": [
@@ -145,12 +133,24 @@
       "constituent_count": 6
     },
     {
+      "sector": "Infra",
+      "ticker": "^CNXINFRA",
+      "current_price": 9465.95,
+      "change_1d_pct": 0.18,
+      "change_1m_pct": 2.61,
+      "relative_strength": -5.11,
+      "status": "LAGGING",
+      "status_desc": "Severe underperformance vs benchmark; avoid aggressive longs.",
+      "constituents": [],
+      "constituent_count": 0
+    },
+    {
       "sector": "IT",
       "ticker": "^CNXIT",
-      "current_price": 32547.25,
-      "change_1d_pct": -2.24,
-      "change_1m_pct": 0.32,
-      "relative_strength": -9.19,
+      "current_price": 32296.95,
+      "change_1d_pct": -0.77,
+      "change_1m_pct": -0.78,
+      "relative_strength": -8.5,
       "status": "LAGGING",
       "status_desc": "Severe underperformance vs benchmark; avoid aggressive longs.",
       "constituents": [
@@ -166,10 +166,10 @@
     {
       "sector": "Metals",
       "ticker": "^CNXMETAL",
-      "current_price": 11896.55,
-      "change_1d_pct": -0.16,
-      "change_1m_pct": -2.19,
-      "relative_strength": -11.7,
+      "current_price": 11823.8,
+      "change_1d_pct": -0.61,
+      "change_1m_pct": -2.65,
+      "relative_strength": -10.37,
       "status": "LAGGING",
       "status_desc": "Severe underperformance vs benchmark; avoid aggressive longs.",
       "constituents": [
@@ -184,9 +184,9 @@
     }
   ],
   "top_leading": [
-    "Realty",
     "Banking",
-    "FMCG"
+    "Realty",
+    "Pharma"
   ],
-  "timestamp": "2026-12-02 21:50:40 IST"
+  "timestamp": "2026-12-03 17:44:06 IST"
 }

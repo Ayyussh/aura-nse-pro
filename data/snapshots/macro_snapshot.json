@@ -1,43 +1,43 @@
 {
-  "as_of_date": "2026-12-02",
-  "macro_pressure_index": 50.0,
+  "as_of_date": "2026-12-03",
+  "macro_pressure_index": 60.0,
   "regime_impact": "NEUTRAL",
   "brent_crude": {
     "symbol": "BZ=F",
     "name": "Brent Crude Oil ($/bbl)",
-    "current_value": 92.87,
-    "change_5d_pct": 1.61,
-    "change_20d_pct": -11.36,
+    "current_value": 91.16,
+    "change_5d_pct": -3.65,
+    "change_20d_pct": -12.01,
     "interpretation": "Stable / Benign"
   },
   "us_10y_yield": {
     "symbol": "^TNX",
     "name": "US 10-Year Treasury Yield (%)",
-    "current_value": 5.07,
-    "change_5d_pct": 3.34,
-    "change_20d_pct": 5.02,
+    "current_value": 5.08,
+    "change_5d_pct": 3.51,
+    "change_20d_pct": 5.26,
     "interpretation": "Rising yields trigger emerging market FII outflows"
   },
   "usdinr": {
     "symbol": "USDINR=X",
     "name": "USD / INR Exchange Rate",
-    "current_value": 92.97,
-    "change_5d_pct": 0.18,
-    "change_20d_pct": -2.04,
+    "current_value": 92.96,
+    "change_5d_pct": 0.78,
+    "change_20d_pct": -1.86,
     "interpretation": "Rupee orderly"
   },
   "dxy": {
     "symbol": "DX-Y.NYB",
     "name": "US Dollar Index (DXY)",
-    "current_value": 104.78,
-    "change_5d_pct": 0.94,
-    "change_20d_pct": 2.98,
-    "interpretation": "Dollar neutral"
+    "current_value": 104.92,
+    "change_5d_pct": 1.2,
+    "change_20d_pct": 2.99,
+    "interpretation": "Dollar surge pressures emerging markets"
   },
   "tailwinds": [
     "Stable global interest rates and orderly crude prices"
   ],
   "headwinds": [
-    "No severe macro shocks active"
+    "US Dollar Index rallied +1.2% (risk-off global sentiment)"
   ]
 }
