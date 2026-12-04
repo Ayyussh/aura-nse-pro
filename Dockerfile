@@ -1,43 +1,19 @@
-# Production Dockerfile for AURA-NSE Pro
 FROM python:3.11-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PORT=8080
 
 WORKDIR /app
 
-# Install system dependencies
-RUN apt-get update && apt-get install -y --no-install-recommends \
-    build-essential \
-    curl \
-    && rm -rf /var/lib/apt/lists/*
+COPY requirements.txt .
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir -r requirements.txt
 
-# Install uv for ultra-fast deterministic dependency management
-RUN curl -LsSf https://astral.sh/uv/install.sh | sh
-ENV PATH="/root/.local/bin:${PATH}"
+COPY backend/ ./backend/
+COPY config/ ./config/
+COPY scripts/ ./scripts/
 
-# Copy requirements and install
-COPY pyproject.toml .
-RUN uv pip install --system \
-    fastapi \
-    uvicorn \
-    pydantic \
-    pydantic-settings \
-    sqlalchemy \
-    alembic \
-    apscheduler \
-    pandas \
-    numpy \
-    yfinance \
-    scikit-learn \
-    lightgbm \
-    shap \
-    httpx \
-    tenacity \
-    cryptography \
-    pyyaml \
-    google-genai
+EXPOSE 8080
 
-# Copy application code and built frontend
-COPY . .
-
-EXPOSE 8000
-
-CMD ["uvicorn", "backend.main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["sh", "-c", "uvicorn backend.api.endpoints:app --host 0.0.0.0 --port ${PORT:-8080}"]

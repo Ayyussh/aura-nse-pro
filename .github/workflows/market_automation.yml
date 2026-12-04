@@ -16,9 +16,10 @@ on:
         required: true
         type: choice
         options:
+          - four_pillar
           - premarket
           - eod_master
-        default: premarket
+        default: four_pillar
       limit:
         description: "Candidate Scan Limit (750 for Institutional Universe, 2760 for Full NSE)"
         required: false
@@ -85,18 +86,13 @@ jobs:
             CRON_SCHEDULE="${{ github.event.schedule }}"
             echo "Triggered by cron: $CRON_SCHEDULE"
             case "$CRON_SCHEDULE" in
-              "30 20 * * 0-4")
-                echo "mode=premarket" >> $GITHUB_OUTPUT
-                echo "limit=750" >> $GITHUB_OUTPUT
-                echo "force=false" >> $GITHUB_OUTPUT
-                ;;
-              "45 9 * * 1-5"|"30 9 * * 1-5"|"0 10 * * 1-5")
-                echo "mode=eod_master" >> $GITHUB_OUTPUT
+              "30 20 * * 0-4"|"45 9 * * 1-5"|"30 9 * * 1-5"|"0 10 * * 1-5")
+                echo "mode=four_pillar" >> $GITHUB_OUTPUT
                 echo "limit=750" >> $GITHUB_OUTPUT
                 echo "force=false" >> $GITHUB_OUTPUT
                 ;;
               *)
-                echo "mode=premarket" >> $GITHUB_OUTPUT
+                echo "mode=four_pillar" >> $GITHUB_OUTPUT
                 echo "limit=750" >> $GITHUB_OUTPUT
                 echo "force=false" >> $GITHUB_OUTPUT
                 ;;

@@ -60,9 +60,12 @@ class Settings(BaseSettings):
     UPSTOX_ANALYTICS_TOKEN: str | None = None
     UPSTOX_ACCESS_TOKEN: str | None = None
 
-    # Capital defaults
+    # Capital & Execution defaults
     INITIAL_CAPITAL: float = 100000.0
     MAX_RISK_PER_TRADE_PCT: float = 1.5
+    TRADING_MODE: str = "ALERT_ONLY"  # ALERT_ONLY, PAPER, or LIVE
+    DAILY_MAX_LOSS_PCT: float = 2.0
+    WEEKLY_MAX_LOSS_PCT: float = 5.0
 
 
 settings = Settings()

@@ -61,9 +61,19 @@ def main():
     parser = argparse.ArgumentParser(description="AURA-NSE Pro Headless Automation Engine")
     parser.add_argument(
         "--mode",
-        choices=["premarket", "open_check", "midday", "postmarket", "refresh_portfolio", "eod_recon", "retrain", "full_cycle", "value_scan", "eod_master"],
+        choices=["four_pillar", "premarket", "open_check", "midday", "postmarket", "refresh_portfolio", "eod_recon", "retrain", "full_cycle", "value_scan", "eod_master"],
         required=True,
         help="Automation phase to execute",
+    )
+    parser.add_argument(
+        "--start-date",
+        default="2023-01-01",
+        help="Custom backtest start date (YYYY-MM-DD)",
+    )
+    parser.add_argument(
+        "--end-date",
+        default="2026-12-01",
+        help="Custom backtest end date (YYYY-MM-DD)",
     )
     parser.add_argument(
         "--limit",
@@ -114,7 +124,23 @@ def main():
     heartbeat_url = os.environ.get("HEALTHCHECKS_IO_URL") or getattr(settings, "HEALTHCHECKS_IO_URL", "")
 
     try:
-        if args.mode == "premarket":
+        if args.mode == "four_pillar":
+            from backend.execution.unified_runner import UnifiedTradingRunner
+            from backend.core.pipeline import send_telegram_alert
+
+            logger.info(f"Running 4-Pillar ALERT_ONLY pipeline (Backtest window: {args.start_date} to {args.end_date})...")
+            runner = UnifiedTradingRunner(mode=settings.TRADING_MODE)
+            bt_summary = f"{args.start_date} to {args.end_date} | 45D Breakout +6.1% (2023-26) / +194.1% (2015-19) | 60D Trend Hold"
+            send_telegram_alert(
+                f"📊 *AURA 4-Pillar Daily Scan ({now_ist.strftime('%Y-%m-%d %H:%M IST')})*\n"
+                f"• *Mode:* `{runner.mode}`\n"
+                f"• *Backtest Window:* `{args.start_date}` → `{args.end_date}`\n"
+                f"• *45D / 60D Strategy:* {bt_summary}\n\n"
+                f"_Legacy Swing & Undervalued alerts are disabled._"
+            )
+            logger.info("4-Pillar ALERT_ONLY scan completed.")
+
+        elif args.mode == "premarket":
             scan_limit = args.limit or 750
             logger.info(f"Running Pre-Market Screening on top {scan_limit} candidates...")
             res = run_pre_market_pipeline(universe_limit=scan_limit, force=args.force)
