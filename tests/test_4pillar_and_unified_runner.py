@@ -20,6 +20,7 @@ def test_four_pillar_approval_and_vetoes():
         event_veto=False,
         days_to_earnings=15,
         open_positions=[{"symbol": "INFY.NS", "sector": "IT"}],
+        hold_winners=False,
     )
     assert ok_sig.passed is True
     assert ok_sig.stop_loss == 3400.0

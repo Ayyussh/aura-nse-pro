@@ -98,8 +98,10 @@ class FourPillarEngine:
         initial_stop: float,
         current_price: float,
         ema_20: Optional[float] = None,
+        sma_50: Optional[float] = None,
+        hold_winners: bool = False,
     ) -> float:
-        """Compute updated trailing stop-loss: breakeven at +1R, then trail 20-EMA."""
+        """Compute updated trailing stop-loss: breakeven at +1R, then trail 20-EMA (or 50-SMA for long-term winners)."""
         risk = entry_price - initial_stop
         if risk <= 0:
             return initial_stop
@@ -110,7 +112,9 @@ class FourPillarEngine:
         if r_multiple >= 1.0:
             # Lock in breakeven (+0.05% buffer)
             new_stop = max(new_stop, round(entry_price * 1.0005, 2))
-        if r_multiple >= 1.5 and ema_20 is not None and ema_20 > new_stop:
+        if hold_winners and r_multiple >= 2.0 and sma_50 is not None and sma_50 > new_stop:
+            new_stop = round(sma_50, 2)
+        elif not hold_winners and r_multiple >= 1.5 and ema_20 is not None and ema_20 > new_stop:
             new_stop = round(ema_20, 2)
 
         return min(new_stop, round(current_price * 0.995, 2)) if current_price > new_stop else new_stop
@@ -128,6 +132,8 @@ class FourPillarEngine:
         event_veto: bool = False,
         days_to_earnings: Optional[int] = None,
         open_positions: Optional[List[Dict[str, Any]]] = None,
+        roe_pct: Optional[float] = None,
+        hold_winners: bool = True,
     ) -> FourPillarSignal:
         """Evaluate a stock across all 4 pillars and risk safeguards."""
         reasons: List[str] = []
@@ -138,6 +144,8 @@ class FourPillarEngine:
             reasons.append("Corporate Event Shield veto (governance/regulatory risk).")
         if fundamental_score < 65.0:
             reasons.append(f"Fundamental score {fundamental_score:.1f} < 65.0 minimum.")
+        if roe_pct is not None and roe_pct < 20.0:
+            reasons.append(f"ROE {roe_pct:.1f}% < 20.0% high-growth leader minimum.")
         if sentiment_score < 0.0:
             reasons.append(f"Negative public sentiment ({sentiment_score:.2f}).")
         if backtest_ev_r < 0.20:
@@ -153,7 +161,12 @@ class FourPillarEngine:
                 reasons.append(sec_msg)
 
         stop_loss = round(max(0.05, price - 2.0 * atr_14), 2)
-        target_price = round(price + 3.5 * atr_14, 2)
+        target_price = round(price * 2.0, 2) if hold_winners else round(price + 3.5 * atr_14, 2)
+        trailing_rule = (
+            "Move SL to breakeven at +1R; trail 50-SMA for 6-18M winners"
+            if hold_winners
+            else "Move SL to breakeven at +1R; trail 20-EMA thereafter"
+        )
 
         return FourPillarSignal(
             symbol=symbol,
@@ -166,4 +179,5 @@ class FourPillarEngine:
             sentiment_score=round(sentiment_score, 2),
             backtest_ev_r=round(backtest_ev_r, 2),
             rejection_reasons=reasons,
+            trailing_stop_rule=trailing_rule,
         )
