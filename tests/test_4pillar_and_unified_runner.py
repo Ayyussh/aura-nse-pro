@@ -128,3 +128,21 @@ def test_unified_runner_alert_only_mode(monkeypatch):
     assert res["orders"][0]["status"] == "ALERT_SENT"
     assert len(sent_messages) == 1
     assert "INFY.NS" in sent_messages[0]
+
+
+def test_two_step_funnel_triggers():
+    from backend.strategies.institutional_4pillar import FourPillarEngine
+
+    ok_bounce, tag1 = FourPillarEngine.check_two_step_funnel(
+        price=105.0, low=99.8, ema_20=100.0, sma_50=95.0, sma_200=85.0,
+        high_20=108.0, high_52w=115.0, volume=160000, vol_avg_20=100000,
+    )
+    assert ok_bounce is True
+    assert "20-EMA Bounce" in tag1
+
+    ok_bo, tag2 = FourPillarEngine.check_two_step_funnel(
+        price=112.0, low=108.0, ema_20=105.0, sma_50=100.0, sma_200=90.0,
+        high_20=110.0, high_52w=114.0, volume=220000, vol_avg_20=100000,
+    )
+    assert ok_bo is True
+    assert "52W-High Breakout" in tag2

@@ -119,6 +119,41 @@ class FourPillarEngine:
 
         return min(new_stop, round(current_price * 0.995, 2)) if current_price > new_stop else new_stop
 
+    @staticmethod
+    def check_two_step_funnel(
+        price: float,
+        low: float,
+        ema_20: float,
+        sma_50: float,
+        sma_200: float,
+        high_20: float,
+        high_52w: float,
+        volume: float,
+        vol_avg_20: float,
+    ) -> tuple[bool, str]:
+        """Reddit/YouTube Two-Step Funnel: 20-EMA Bounce (Vol > 1.5x) OR 52W-High Breakout (Vol > 2x)."""
+        if price <= sma_200 or vol_avg_20 <= 0:
+            return False, "Price <= 200-SMA or invalid volume."
+
+        ema_bounce = (
+            price > sma_50
+            and low <= ema_20 * 1.005
+            and price > ema_20
+            and volume > 1.5 * vol_avg_20
+        )
+        if ema_bounce:
+            return True, "20-EMA Bounce (Vol > 1.5x)"
+
+        breakout_52w = (
+            price > high_20
+            and price >= 0.97 * high_52w
+            and volume > 2.0 * vol_avg_20
+        )
+        if breakout_52w:
+            return True, "52W-High Breakout (Vol > 2.0x)"
+
+        return False, "No Two-Step Funnel trigger (20-EMA Bounce or 52W-High 2x Vol Breakout)."
+
     def evaluate_candidate(
         self,
         symbol: str,
