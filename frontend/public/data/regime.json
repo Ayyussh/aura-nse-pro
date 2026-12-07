@@ -54,46 +54,46 @@
       "is_outperforming": false
     }
   ],
-  "macro_pressure_index": 40.0,
+  "macro_pressure_index": 50.0,
   "macro_regime_impact": "NEUTRAL",
   "macro_factors": {
-    "as_of_date": "2026-12-04",
-    "macro_pressure_index": 40.0,
+    "as_of_date": "2026-12-07",
+    "macro_pressure_index": 50.0,
     "regime_impact": "NEUTRAL",
     "brent_crude": {
       "symbol": "BZ=F",
       "name": "Brent Crude Oil ($/bbl)",
-      "current_value": 91.4,
-      "change_5d_pct": -4.23,
-      "change_20d_pct": -3.4,
+      "current_value": 92.56,
+      "change_5d_pct": -3.24,
+      "change_20d_pct": -5.86,
       "interpretation": "Stable / Benign"
     },
     "us_10y_yield": {
       "symbol": "^TNX",
       "name": "US 10-Year Treasury Yield (%)",
-      "current_value": 5.01,
-      "change_5d_pct": 1.46,
-      "change_20d_pct": 2.19,
+      "current_value": 5.02,
+      "change_5d_pct": 1.74,
+      "change_20d_pct": 2.61,
       "interpretation": "Yields controlled"
     },
     "usdinr": {
       "symbol": "USDINR=X",
       "name": "USD / INR Exchange Rate",
       "current_value": 92.96,
-      "change_5d_pct": 0.55,
-      "change_20d_pct": -1.89,
+      "change_5d_pct": -0.03,
+      "change_20d_pct": -1.0,
       "interpretation": "Rupee orderly"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "name": "US Dollar Index (DXY)",
-      "current_value": 104.92,
-      "change_5d_pct": 0.87,
-      "change_20d_pct": 3.36,
+      "current_value": 104.98,
+      "change_5d_pct": 0.57,
+      "change_20d_pct": 2.62,
       "interpretation": "Dollar neutral"
     },
     "tailwinds": [
-      "Brent Crude softened -4.2% in 5 days (positive for Indian margins)"
+      "Stable global interest rates and orderly crude prices"
     ],
     "headwinds": [
       "No severe macro shocks active"
@@ -110,9 +110,9 @@
     "total_call_oi": 15000000,
     "total_put_oi": 15300000,
     "sentiment": "NEUTRAL",
-    "as_of_timestamp": "2026-12-04T18:22:39.112173",
+    "as_of_timestamp": "2026-12-07T01:58:12.146495",
     "data_source": "BENCHMARK_DERIVATIVES_BASELINE"
   },
-  "evaluated_at": "2026-12-04T18:22:40.422487",
-  "snapshot_generated_at": "2026-12-04T23:52:34.437970+05:30"
+  "evaluated_at": "2026-12-07T01:58:13.118303",
+  "snapshot_generated_at": "2026-12-07T07:28:08.682888+05:30"
 }

@@ -1,41 +1,41 @@
 {
-  "as_of_date": "2026-12-04",
-  "macro_pressure_index": 40.0,
+  "as_of_date": "2026-12-07",
+  "macro_pressure_index": 50.0,
   "regime_impact": "NEUTRAL",
   "brent_crude": {
     "symbol": "BZ=F",
     "name": "Brent Crude Oil ($/bbl)",
-    "current_value": 91.4,
-    "change_5d_pct": -4.23,
-    "change_20d_pct": -3.4,
+    "current_value": 92.56,
+    "change_5d_pct": -3.24,
+    "change_20d_pct": -5.86,
     "interpretation": "Stable / Benign"
   },
   "us_10y_yield": {
     "symbol": "^TNX",
     "name": "US 10-Year Treasury Yield (%)",
-    "current_value": 5.01,
-    "change_5d_pct": 1.46,
-    "change_20d_pct": 2.19,
+    "current_value": 5.02,
+    "change_5d_pct": 1.74,
+    "change_20d_pct": 2.61,
     "interpretation": "Yields controlled"
   },
   "usdinr": {
     "symbol": "USDINR=X",
     "name": "USD / INR Exchange Rate",
     "current_value": 92.96,
-    "change_5d_pct": 0.55,
-    "change_20d_pct": -1.89,
+    "change_5d_pct": -0.03,
+    "change_20d_pct": -1.0,
     "interpretation": "Rupee orderly"
   },
   "dxy": {
     "symbol": "DX-Y.NYB",
     "name": "US Dollar Index (DXY)",
-    "current_value": 104.92,
-    "change_5d_pct": 0.87,
-    "change_20d_pct": 3.36,
+    "current_value": 104.98,
+    "change_5d_pct": 0.57,
+    "change_20d_pct": 2.62,
     "interpretation": "Dollar neutral"
   },
   "tailwinds": [
-    "Brent Crude softened -4.2% in 5 days (positive for Indian margins)"
+    "Stable global interest rates and orderly crude prices"
   ],
   "headwinds": [
     "No severe macro shocks active"
