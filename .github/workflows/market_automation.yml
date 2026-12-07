@@ -1,14 +1,6 @@
 name: "AURA Market Automation & Self-Improving Pipeline"
 
 on:
-  schedule:
-    # 02:00 AM IST (20:30 UTC Sun-Thu): Early Swing Screener (Tier 1 Buys + Tier 2 Momentum Watchlist)
-    # (Runs ~7 hours before 9:15 AM market open, so even with GitHub runner delays, data is ready before wake-up)
-    - cron: '30 20 * * 0-4'
-    # 03:15 PM IST (09:45 UTC Mon-Fri): EOD Master Run (Portfolio Refresh + Trade Grading + 750 Compounder Screener + Single Daily Deploy)
-    # (Runs around 3:15 PM market close, so daily candles are final and results are recorded immediately)
-    - cron: '45 9 * * 1-5'
-
   workflow_dispatch:
     inputs:
       mode:
