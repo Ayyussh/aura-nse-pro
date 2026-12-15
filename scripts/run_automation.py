@@ -61,7 +61,7 @@ def main():
     parser = argparse.ArgumentParser(description="AURA-NSE Pro Headless Automation Engine")
     parser.add_argument(
         "--mode",
-        choices=["four_pillar", "premarket", "open_check", "midday", "postmarket", "refresh_portfolio", "eod_recon", "retrain", "full_cycle", "value_scan", "eod_master"],
+        choices=["intraday_orb", "four_pillar", "premarket", "open_check", "midday", "postmarket", "refresh_portfolio", "eod_recon", "retrain", "full_cycle", "value_scan", "eod_master"],
         required=True,
         help="Automation phase to execute",
     )
@@ -124,7 +124,15 @@ def main():
     heartbeat_url = os.environ.get("HEALTHCHECKS_IO_URL") or getattr(settings, "HEALTHCHECKS_IO_URL", "")
 
     try:
-        if args.mode == "four_pillar":
+        if args.mode == "intraday_orb":
+            from backend.strategies.intraday_orb_scanner import run_intraday_orb_scan
+
+            scan_limit = args.limit or 100
+            logger.info(f"Running Intraday ORB + VWAP + Volume Surge Scan (limit={scan_limit})...")
+            res = run_intraday_orb_scan(limit=scan_limit, send_alert=True)
+            logger.info(f"Intraday ORB Scan Complete: Bias={res['bias']}, Picks={len(res['picks'])}")
+
+        elif args.mode == "four_pillar":
             from backend.execution.unified_runner import UnifiedTradingRunner
             from backend.core.pipeline import send_telegram_alert
 
