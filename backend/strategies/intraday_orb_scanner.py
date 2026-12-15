@@ -123,8 +123,8 @@ def evaluate_intraday_orb(
     return None
 
 
-def run_intraday_orb_scan(limit: int = 100, send_alert: bool = True) -> Dict[str, Any]:
-    """Scan top liquid NSE F&O stocks on 5-min bars and dispatch Telegram alert."""
+def run_intraday_orb_scan(limit: int = 750, send_alert: bool = True) -> Dict[str, Any]:
+    """Scan top liquid NSE F&O / institutional stocks on 5-min bars and dispatch Telegram alert."""
     now_ist = get_ist_now()
     nifty = yf.download("^NSEI", period="1d", interval="5m", progress=False)
     if isinstance(nifty.columns, pd.MultiIndex):
@@ -136,16 +136,22 @@ def run_intraday_orb_scan(limit: int = 100, send_alert: bool = True) -> Dict[str
         if float(nifty["Close"].iloc[-1]) < float(n_vwap.iloc[-1]):
             market_bias = "BEARISH"
 
-    symbols = get_universe_symbols(limit=limit, mode="curated")
+    symbols = get_universe_symbols(limit=limit, mode="all")
     setups: List[IntradaySetup] = []
 
-    raw = yf.download(symbols, period="1d", interval="5m", group_by="ticker", progress=False, threads=True)
-    for sym in symbols:
+    batch_size = 150
+    for idx in range(0, len(symbols), batch_size):
+        batch = symbols[idx : idx + batch_size]
         try:
-            df_s = raw[sym].dropna(subset=["Close"]) if len(symbols) > 1 else raw.dropna(subset=["Close"])
-            res = evaluate_intraday_orb(sym, df_s, market_bias, capital=settings.INITIAL_CAPITAL)
-            if res is not None:
-                setups.append(res)
+            raw = yf.download(batch, period="1d", interval="5m", group_by="ticker", progress=False, threads=True)
+            for sym in batch:
+                try:
+                    df_s = raw[sym].dropna(subset=["Close"]) if len(batch) > 1 else raw.dropna(subset=["Close"])
+                    res = evaluate_intraday_orb(sym, df_s, market_bias, capital=settings.INITIAL_CAPITAL)
+                    if res is not None:
+                        setups.append(res)
+                except Exception:
+                    continue
         except Exception:
             continue
 
