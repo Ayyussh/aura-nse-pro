@@ -6,6 +6,8 @@ on:
     - cron: '1 4 * * 1-5'
     # 01:30 PM IST (08:00 UTC Mon-Fri): Afternoon European-open trend continuation window
     - cron: '0 8 * * 1-5'
+    # 03:20 PM IST (09:50 UTC Mon-Fri): EOD Paper-Trade Grading & P&L Scorecard
+    - cron: '50 9 * * 1-5'
   workflow_dispatch:
     inputs:
       limit:
@@ -37,4 +39,8 @@ jobs:
       - run: |
           EXTRA=""
           if [ "${{ github.event.inputs.force }}" = "true" ]; then EXTRA="--force"; fi
-          python scripts/run_automation.py --mode intraday_orb --limit ${{ github.event.inputs.limit || 750 }} $EXTRA
+          if [ "${{ github.event.schedule }}" = "50 9 * * 1-5" ]; then
+            python scripts/run_automation.py --mode intraday_grade $EXTRA
+          else
+            python scripts/run_automation.py --mode intraday_orb --limit ${{ github.event.inputs.limit || 750 }} $EXTRA
+          fi

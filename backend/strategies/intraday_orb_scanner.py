@@ -9,19 +9,22 @@ Implements the 3-document intraday blueprint:
 
 from __future__ import annotations
 
+import json
 import logging
 from dataclasses import dataclass, asdict
+from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 import numpy as np
 import pandas as pd
 import yfinance as yf
 
-from backend.core.config import settings
+from backend.core.config import PROJECT_ROOT, settings
 from backend.data.holiday_calendar import get_ist_now
 from backend.data.universe import get_universe_symbols
 
 logger = logging.getLogger("aura.intraday_orb")
+LEDGER_FILE = PROJECT_ROOT / "data" / "snapshots" / "intraday_paper_ledger.json"
 
 
 @dataclass
@@ -157,6 +160,7 @@ def run_intraday_orb_scan(limit: int = 750, send_alert: bool = True) -> Dict[str
 
     setups.sort(key=lambda x: x.vol_ratio, reverse=True)
     top_picks = setups[:3]
+    log_intraday_picks(top_picks)
 
     if send_alert:
         from backend.core.pipeline import send_telegram_alert
@@ -180,3 +184,120 @@ def run_intraday_orb_scan(limit: int = 750, send_alert: bool = True) -> Dict[str
         send_telegram_alert("\n".join(lines))
 
     return {"bias": market_bias, "scanned": len(symbols), "picks": [p.to_dict() for p in top_picks]}
+
+
+def _load_ledger() -> List[Dict[str, Any]]:
+    if LEDGER_FILE.exists():
+        try:
+            with open(LEDGER_FILE, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, list):
+                    return data
+        except Exception:
+            pass
+    return []
+
+
+def _save_ledger(rows: List[Dict[str, Any]]) -> None:
+    LEDGER_FILE.parent.mkdir(parents=True, exist_ok=True)
+    with open(LEDGER_FILE, "w", encoding="utf-8") as f:
+        json.dump(rows, f, indent=2)
+
+
+def log_intraday_picks(picks: List[IntradaySetup]) -> None:
+    """Log today's suggested picks into the intraday paper-trading ledger."""
+    if not picks:
+        return
+    today_str = get_ist_now().date().isoformat()
+    ledger = _load_ledger()
+    existing = {(r["date"], r["symbol"]) for r in ledger}
+    for p in picks:
+        if (today_str, p.symbol) not in existing:
+            ledger.append({
+                "date": today_str,
+                "status": "OPEN",
+                "pnl_rs": 0.0,
+                "exit_price": None,
+                "exit_reason": None,
+                **p.to_dict(),
+            })
+    _save_ledger(ledger)
+
+
+def grade_intraday_paper_trades(send_alert: bool = True) -> Dict[str, Any]:
+    """Grade all OPEN intraday paper trades against today's High/Low/Close and report P&L."""
+    ledger = _load_ledger()
+    open_trades = [r for r in ledger if r.get("status") == "OPEN"]
+    graded_today: List[Dict[str, Any]] = []
+
+    for r in open_trades:
+        sym = r["symbol"]
+        try:
+            df = yf.download(sym, period="1d", interval="1d", progress=False)
+            if df.empty:
+                continue
+            if isinstance(df.columns, pd.MultiIndex):
+                df.columns = df.columns.get_level_values(0)
+            hi = float(df["High"].iloc[-1])
+            lo = float(df["Low"].iloc[-1])
+            cl = float(df["Close"].iloc[-1])
+
+            direction = r["direction"]
+            entry = float(r["entry_price"])
+            sl = float(r["stop_loss"])
+            t1 = float(r["target_1"])
+            t2 = float(r["target_2"])
+            qty = int(r["qty"])
+
+            if direction == "LONG":
+                if lo <= sl:
+                    exit_p, reason = sl, "STOP_LOSS"
+                elif hi >= t2:
+                    exit_p, reason = t2, "TARGET_2 (1:2)"
+                elif hi >= t1:
+                    exit_p, reason = t1, "TARGET_1 (1:1.5)"
+                else:
+                    exit_p, reason = cl, "EOD_CLOSE"
+                pnl = (exit_p - entry) * qty
+            else:
+                if hi >= sl:
+                    exit_p, reason = sl, "STOP_LOSS"
+                elif lo <= t2:
+                    exit_p, reason = t2, "TARGET_2 (1:2)"
+                elif lo <= t1:
+                    exit_p, reason = t1, "TARGET_1 (1:1.5)"
+                else:
+                    exit_p, reason = cl, "EOD_CLOSE"
+                pnl = (entry - exit_p) * qty
+
+            r["status"] = "CLOSED"
+            r["exit_price"] = round(exit_p, 2)
+            r["exit_reason"] = reason
+            r["pnl_rs"] = round(pnl, 2)
+            graded_today.append(r)
+        except Exception:
+            continue
+
+    _save_ledger(ledger)
+    closed = [r for r in ledger if r.get("status") == "CLOSED"]
+    cum_pnl = sum(float(r.get("pnl_rs", 0.0)) for r in closed)
+    wins = sum(1 for r in closed if float(r.get("pnl_rs", 0.0)) > 0)
+    wr = (wins / len(closed) * 100.0) if closed else 0.0
+
+    if send_alert:
+        from backend.core.pipeline import send_telegram_alert
+
+        today_pnl = sum(float(r.get("pnl_rs", 0.0)) for r in graded_today)
+        lines = [
+            f"📊 *AURA Intraday Paper-Trade EOD Scorecard ({get_ist_now().strftime('%Y-%m-%d')})*",
+            f"• *Today's Graded:* {len(graded_today)} | *Today's P&L:* `₹{today_pnl:+,.2f}`",
+            f"• *Cumulative P&L:* `₹{cum_pnl:+,.2f}` | *Win Rate:* `{wr:.1f}%` ({wins}/{len(closed)})\n",
+        ]
+        for r in graded_today:
+            lines.append(
+                f"• *{r['symbol']}* (`{r['direction']}`): `₹{r['entry_price']}` → `₹{r['exit_price']}` "
+                f"| `{r['exit_reason']}` | P&L: `₹{r['pnl_rs']:+,.2f}`"
+            )
+        send_telegram_alert("\n".join(lines))
+
+    return {"graded_today": len(graded_today), "cumulative_pnl_rs": round(cum_pnl, 2), "win_rate_pct": round(wr, 1)}

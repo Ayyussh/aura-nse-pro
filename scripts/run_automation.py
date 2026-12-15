@@ -61,7 +61,7 @@ def main():
     parser = argparse.ArgumentParser(description="AURA-NSE Pro Headless Automation Engine")
     parser.add_argument(
         "--mode",
-        choices=["intraday_orb", "four_pillar", "premarket", "open_check", "midday", "postmarket", "refresh_portfolio", "eod_recon", "retrain", "full_cycle", "value_scan", "eod_master"],
+        choices=["intraday_orb", "intraday_grade", "four_pillar", "premarket", "open_check", "midday", "postmarket", "refresh_portfolio", "eod_recon", "retrain", "full_cycle", "value_scan", "eod_master"],
         required=True,
         help="Automation phase to execute",
     )
@@ -131,6 +131,13 @@ def main():
             logger.info(f"Running Intraday ORB + VWAP + Volume Surge Scan (limit={scan_limit})...")
             res = run_intraday_orb_scan(limit=scan_limit, send_alert=True)
             logger.info(f"Intraday ORB Scan Complete: Bias={res['bias']}, Picks={len(res['picks'])}")
+
+        elif args.mode == "intraday_grade":
+            from backend.strategies.intraday_orb_scanner import grade_intraday_paper_trades
+
+            logger.info("Grading today's Intraday ORB paper trades...")
+            res = grade_intraday_paper_trades(send_alert=True)
+            logger.info(f"Intraday Paper Grading Complete: {res}")
 
         elif args.mode == "four_pillar":
             from backend.execution.unified_runner import UnifiedTradingRunner
