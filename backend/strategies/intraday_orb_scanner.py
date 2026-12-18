@@ -166,20 +166,21 @@ def run_intraday_orb_scan(limit: int = 750, send_alert: bool = True) -> Dict[str
         from backend.core.pipeline import send_telegram_alert
 
         lines = [
-            f"⚡ *AURA Intraday ORB + VWAP Scanner ({now_ist.strftime('%H:%M IST')})*",
-            f"📊 *Market Bias:* `{market_bias}` | *Scanned:* {len(symbols)} F&O/Liquid Stocks",
-            f"🎯 *Top Picks:* {len(top_picks)}\n",
+            f"📌 *AURA Active Calls — Intraday ({now_ist.strftime('%d %b, %H:%M IST')})*",
+            f"📈 *Market Bias:* `{market_bias}` | *Active Setups:* {len(top_picks)}\n",
         ]
         if not top_picks:
-            lines.append("🚫 *No 15-min ORB + Volume Surge setups triggered yet.*")
-            lines.append("_Capital preservation active. Do not force trades._")
+            lines.append("⚪ *No high-conviction calls triggered right now.*")
+            lines.append("_Waiting for clean ORB + Volume confirmation._")
         else:
             for idx, p in enumerate(top_picks, 1):
+                badge = "🟢 BUY" if p.direction == "LONG" else "🔴 SELL"
+                exp_ret_pct = abs(p.target_2 - p.entry_price) / p.entry_price * 100.0
                 lines.append(
-                    f"*{idx}. {p.symbol}* — `{p.direction}` (Vol: `{p.vol_ratio}x`)\n"
-                    f"   Entry: `₹{p.entry_price}` | SL: `₹{p.stop_loss}` | Qty (1% risk): `{p.qty}`\n"
-                    f"   T1 (1:1.5): `₹{p.target_1}` | T2 (1:2): `₹{p.target_2}`\n"
-                    f"   VWAP: `₹{p.vwap}` | ORB: `₹{p.orb_low} - ₹{p.orb_high}`\n"
+                    f"*{idx}. {p.symbol.replace('.NS', '')}* — {badge} (`OPEN`)\n"
+                    f"   • *Entry:* `₹{p.entry_price}` | *Stop Loss:* `₹{p.stop_loss}`\n"
+                    f"   • *Targets:* `₹{p.target_1}` / `₹{p.target_2}` (*+{exp_ret_pct:.1f}%*)\n"
+                    f"   • *Timeframe:* `Intraday` | *Qty (1% Risk):* `{p.qty}`\n"
                 )
         send_telegram_alert("\n".join(lines))
 
@@ -289,15 +290,22 @@ def grade_intraday_paper_trades(send_alert: bool = True) -> Dict[str, Any]:
 
         today_pnl = sum(float(r.get("pnl_rs", 0.0)) for r in graded_today)
         lines = [
-            f"📊 *AURA Intraday Paper-Trade EOD Scorecard ({get_ist_now().strftime('%Y-%m-%d')})*",
-            f"• *Today's Graded:* {len(graded_today)} | *Today's P&L:* `₹{today_pnl:+,.2f}`",
-            f"• *Cumulative P&L:* `₹{cum_pnl:+,.2f}` | *Win Rate:* `{wr:.1f}%` ({wins}/{len(closed)})\n",
+            f"🏆 *AURA Closed Calls Track Record ({get_ist_now().strftime('%d %b %Y')})*",
+            f"• *Accuracy:* `{wr:.1f}%` ({wins}/{len(closed)} Wins)",
+            f"• *Today's P&L:* `₹{today_pnl:+,.2f}` | *Cumulative P&L:* `₹{cum_pnl:+,.2f}`\n",
         ]
-        for r in graded_today:
-            lines.append(
-                f"• *{r['symbol']}* (`{r['direction']}`): `₹{r['entry_price']}` → `₹{r['exit_price']}` "
-                f"| `{r['exit_reason']}` | P&L: `₹{r['pnl_rs']:+,.2f}`"
-            )
+        if not graded_today:
+            lines.append("_No open calls to close today._")
+        else:
+            for r in graded_today:
+                icon = "✅" if float(r.get("pnl_rs", 0.0)) > 0 else ("❌" if "STOP" in str(r.get("exit_reason")) else "⚪")
+                ret_pct = ((float(r["exit_price"]) - float(r["entry_price"])) / float(r["entry_price"]) * 100.0)
+                if r["direction"] == "SHORT":
+                    ret_pct = -ret_pct
+                lines.append(
+                    f"{icon} *{r['symbol'].replace('.NS', '')}* (`{r['direction']}`): "
+                    f"`₹{r['entry_price']}` → `₹{r['exit_price']}` (*{ret_pct:+.1f}%*) | `{r['exit_reason']}`"
+                )
         send_telegram_alert("\n".join(lines))
 
     return {"graded_today": len(graded_today), "cumulative_pnl_rs": round(cum_pnl, 2), "win_rate_pct": round(wr, 1)}
